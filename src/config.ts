@@ -14,7 +14,7 @@ export const SITE = {
   // Cloudflare Web Analytics token (visitor counts, no cookies). Empty = no tracking script on the site.
   // Get it at dash.cloudflare.com > Analytics & Logs > Web Analytics > Add a site > islamiyagi.com.
   // It is the 32-character value after "token": in the snippet Cloudflare shows. It is public, not a secret.
-  cloudflareAnalyticsToken: '',
+  cloudflareAnalyticsToken: 'ae8c7222d9c74567b5021a8b7e7b0397',
   // TODO: 공개 연락 이메일
   email: '',
 };
