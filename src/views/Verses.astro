@@ -2,7 +2,10 @@
 import Base from '../layouts/Base.astro';
 import { VERSES, THEMES, type VerseTheme } from '../data/verses';
 import { SURAHS } from '../data/surahs';
+import Crumbs from '../components/Crumbs.astro';
+import { questionsForTheme } from '../data/links';
 import { localePath, type Lang } from '../i18n';
+import { getCollection } from 'astro:content';
 interface Props { lang?: Lang }
 const { lang = 'ko' } = Astro.props;
 const en = lang === 'en';
@@ -14,6 +17,7 @@ const T = en
       quran: 'Quran',
       draft: 'These are plain-language renderings made for this site and are still being checked by a scholar against the Arabic. Some are excerpts from longer verses.',
       jump: 'Themes',
+      ask: 'Questions on this theme',
       whole: 'Whole chapters',
       wholeSub: 'Two short chapters every Muslim knows by heart, in Arabic with pronunciation and meaning',
     }
@@ -24,17 +28,22 @@ const T = en
       quran: '꾸란',
       draft: '이 사이트를 위해 쉬운 말로 옮긴 번역이며, 학자가 아랍어 원문과 대조해 검토하는 중이에요. 일부는 긴 구절의 한 부분이에요.',
       jump: '주제',
+      ask: '이 주제와 이어지는 질문',
       whole: '한 장 전체 읽기',
       wholeSub: '모든 무슬림이 외우는 짧은 두 장을 아랍어 원문, 읽는 법, 뜻과 함께',
     };
 const L = (p: string) => localePath(lang, p);
 const themes = Object.keys(THEMES) as VerseTheme[];
+const qs = await getCollection(en ? 'questionsEn' : 'questions');
+const qFor = (k: VerseTheme) => questionsForTheme(k).map((id) => qs.find((q) => q.id === id)).filter((q) => q !== undefined);
+const crumbs = [{ name: T.title }];
 ---
-<Base title={T.title} description={T.desc} lang={lang}>
+<Base title={T.title} description={T.desc} lang={lang} crumbs={crumbs} image={`/og/${lang}/verses.png`}>
   <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
   <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap" />
   <div class="container">
+    <Crumbs items={crumbs} lang={lang} />
     <h1>{T.title}</h1>
     <p class="muted intro">{T.intro}</p>
     <section class="whole" aria-labelledby="whole-h">
@@ -65,6 +74,9 @@ const themes = Object.keys(THEMES) as VerseTheme[];
             </figure>
           ))}
         </div>
+        {qFor(k).length > 0 && (
+          <p class="theme-qs"><span class="muted">{T.ask}:</span> {qFor(k).map((q, i) => <>{i > 0 && ' · '}<a href={L(`/questions/${q.id}/`)}>{q.data.title}</a></>)}</p>
+        )}
       </section>
     ))}
     <p class="notice draft">{T.draft}</p>
@@ -87,4 +99,5 @@ const themes = Object.keys(THEMES) as VerseTheme[];
   .surah .ar { display: block; font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: 1.9rem; line-height: 1.5; color: var(--accent); margin-bottom: 6px; text-align: left; }
   .surah h3 .muted { font-weight: 500; }
   .draft { margin-top: 40px; max-width: 720px; }
+  .theme-qs { margin: 16px 0 0; font-size: 0.95rem; line-height: 1.8; }
 </style>

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { render } from 'astro:content';
+import Crumbs from '../components/Crumbs.astro';
 import { UI, localePath, type Lang } from '../i18n';
 
 interface Props { all: any[]; lang: Lang }
@@ -10,11 +11,28 @@ const all = [...Astro.props.all].sort((a, b) => a.data.order - b.data.order);
 const groups = Object.entries(t.categories)
   .map(([key, label]) => ({ key, label, items: all.filter((q) => q.data.category === key) }))
   .filter((g) => g.items.length > 0);
+const crumbs = [{ name: t.q.indexTitle }];
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: t.q.indexTitle,
+  inLanguage: lang,
+  mainEntity: {
+    '@type': 'ItemList',
+    itemListElement: all.map((q, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: q.data.title,
+      url: new URL(localePath(lang, `/questions/${q.id}/`), Astro.site).href,
+    })),
+  },
+};
 const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await render(q)).Content })));
 ---
-<Base title={t.q.indexTitle} description={t.q.indexDesc} lang={lang}>
+<Base title={t.q.indexTitle} description={t.q.indexDesc} lang={lang} crumbs={crumbs} jsonLd={jsonLd} image={`/og/${lang}/questions.png`}>
   <div class="container qa">
     <div class="reader-head">
+    <Crumbs items={crumbs} lang={lang} />
     <h1>{t.q.indexTitle}</h1>
     <p class="muted" style="max-width:640px">{t.q.indexIntro}</p>
     <div class="search">

@@ -18,6 +18,8 @@ export const UI = {
     description:
       '히잡, 예수, 할랄, 그리고 폭력과 테러에 대한 걱정까지. 한국 사람들이 이슬람에 대해 가장 많이 묻는 질문에 차분하고 솔직하게 답합니다.',
     skip: '본문으로 건너뛰기',
+    home: '홈',
+    crumbsLabel: '현재 위치',
     navLabel: '주요 메뉴',
     nav: { questions: '질문과 답', you: '나와 이슬람', verses: '꾸란 구절', mosques: '가까운 성원', ask: '질문하기', about: '소개' },
     switchLabel: 'English',
@@ -68,6 +70,8 @@ export const UI = {
     description:
       'Hijab, Jesus, halal, and the hard questions about violence too. Calm, honest answers to the questions Koreans most often ask about Islam. (English version of a Korean site.)',
     skip: 'Skip to content',
+    home: 'Home',
+    crumbsLabel: 'You are here',
     navLabel: 'Main menu',
     nav: { questions: 'Questions', you: 'Islam and you', verses: 'Verses', mosques: 'Find a mosque', ask: 'Ask', about: 'About' },
     switchLabel: '한국어',

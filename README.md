@@ -33,10 +33,34 @@ keywords: [사람들이 검색하는 표현]
 related: [other-slug]
 sources: [꾸란 2:256]
 reviewed: false    # set true after scholarly review
+shareTitle: "짧은 제목"  # optional: calmer title for share previews and the share image
 ---
 
 본문 (해요체). 먼저 독자의 걱정을 인정하고, 그다음 답합니다.
 ```
+
+Then link it into the rest of the site: add it to `QUESTION_LINKS` in `src/data/links.ts` (which verse themes and
+whole chapters show on its page, and in reverse where it appears on /verses/), add an `AUTOLINK` word for it if one fits,
+and make its share image (below).
+
+## Search engines (SEO)
+
+What the site already does on every page: canonical URL, Korean/English `hreflang` pairs, Open Graph and Twitter share
+tags with a 1200x630 image, breadcrumbs (visible and as structured data), and `noindex` on the 404 page.
+
+- **Structured data**: home page has `WebSite` (with site search) and `Organization`; question pages `FAQPage` with
+  last-updated date; the questions list an `ItemList`; every inner page a `BreadcrumbList`.
+- **Internal links**: question pages show related questions, other questions in the same section, matching Quran
+  verses and whole chapters; /verses/ themes and chapter pages link back to questions. All of it is driven by
+  `src/data/links.ts`. The first mention of key words in a question's text (예수, 히잡, 라마단, 모스크…) becomes a link
+  automatically (`src/lib/autolink.mjs`, max 6 per page).
+- **Sitemap** `/sitemap.xml` with each page's real last-changed date from git and its other-language version.
+  **RSS** `/rss.xml` and `/en/rss.xml` (Naver Search Advisor accepts RSS submission).
+- **Share images**: `public/og/<ko|en>/…png`. After adding or renaming a page, run
+  `npm run build && node scripts/og-images.mjs` (needs Playwright) and commit the new images. Pages without one use
+  `public/og/<lang>/default.png`.
+- **Search Console / Naver / Bing**: put each site's verification code in `verify` in `src/config.ts`, then submit
+  `https://islamiyagi.com/sitemap.xml` (and `rss.xml` on Naver). Put the Instagram profile link in `instagram` there too.
 
 ## Before launch
 

@@ -17,6 +17,8 @@ const schema = () =>
     title: z.string(),
     // 첫 문단에 보이는 짧은 답 (검색 요약과 FAQ 구조화 데이터에도 쓰임)
     answer: z.string(),
+    // Shorter, calmer title for share previews (KakaoTalk, Instagram, search cards) when the full title is heavy.
+    shareTitle: z.string().optional(),
     category: z.enum(Object.keys(CATEGORIES) as [keyof typeof CATEGORIES, ...(keyof typeof CATEGORIES)[]]),
     order: z.number().default(100),
     featured: z.boolean().default(false),

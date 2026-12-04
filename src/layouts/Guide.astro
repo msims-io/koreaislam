@@ -1,13 +1,17 @@
 ---
 import Base from './Base.astro';
+import Crumbs from '../components/Crumbs.astro';
 import { UI, localePath, type Lang } from '../i18n';
 interface Props { title: string; description: string; lang?: Lang }
 const { title, description, lang = 'ko' } = Astro.props;
-const eyebrow = UI[lang].nav.you;
+const crumbs = [{ name: UI[lang].nav.you, path: localePath(lang, '/you/') }, { name: title }];
+// e.g. /you/christian/ -> christian
+const slug = Astro.url.pathname.replace(/\/$/, '').split('/').pop();
+const source = `src/pages/${lang === 'en' ? 'en/' : ''}you/${slug}.astro`;
 ---
-<Base title={title} description={description} lang={lang}>
+<Base title={title} description={description} lang={lang} crumbs={crumbs} type="article" image={`/og/${lang}/you/${slug}.png`} source={source}>
   <article class="prose guide">
-    <p class="eyebrow"><a href={localePath(lang, '/you/')}>{eyebrow}</a></p>
+    <Crumbs items={crumbs} lang={lang} />
     <h1>{title}</h1>
     <slot />
   </article>

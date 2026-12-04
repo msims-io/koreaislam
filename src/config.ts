@@ -15,6 +15,13 @@ export const SITE = {
   // Get it at dash.cloudflare.com > Analytics & Logs > Web Analytics > Add a site > islamiyagi.com.
   // It is the 32-character value after "token": in the snippet Cloudflare shows. It is public, not a secret.
   cloudflareAnalyticsToken: 'ae8c7222d9c74567b5021a8b7e7b0397',
+  // Search engine ownership checks. Paste only the code from the meta tag each one gives you
+  // (the part inside content="..."). Empty = no tag. Google: search.google.com/search-console
+  // (URL prefix > HTML tag). Naver: searchadvisor.naver.com (사이트 등록 > HTML 태그). Bing: bing.com/webmasters.
+  verify: { google: '', naver: '', bing: '' },
+  // Full link to the Instagram profile, e.g. https://www.instagram.com/islam.iyagi/. Shown in the footer and
+  // told to search engines as the site's official profile. Empty = hidden.
+  instagram: '',
   // TODO: 공개 연락 이메일
   email: '',
 };

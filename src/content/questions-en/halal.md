@@ -1,5 +1,6 @@
 ---
 title: "What is halal? Is it true halal certification fees fund terrorism?"
+shareTitle: "What is halal?"
 answer: "Halal is Arabic for \"permitted\" and refers to food Muslims may eat. The essentials are avoiding pork and alcohol, and eating meat slaughtered properly in God's name. The claim that halal certification fees fund terrorism is a rumour with no confirmed evidence behind it."
 category: life
 order: 1

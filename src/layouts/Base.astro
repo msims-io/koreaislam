@@ -4,15 +4,28 @@ import '../styles/global.css';
 import NextStep from '../components/NextStep.astro';
 import { SITE } from '../config';
 import { UI, localePath, switchPath, type Lang } from '../i18n';
+import { existsSync } from 'node:fs';
+import { lastModified } from '../lib/lastmod';
 
 interface Props {
   title?: string;
+  // Title for share previews and share image, when it should differ from the page title.
+  shareTitle?: string;
   description?: string;
   nextStep?: boolean;
-  jsonLd?: object;
+  // One schema.org object or several. A BreadcrumbList is added from `crumbs`.
+  jsonLd?: object | object[];
   lang?: Lang;
+  // Breadcrumb trail after Home, e.g. [{ name: '질문과 답', path: '/questions/' }, { name: title }]. Use the same list for <Crumbs />.
+  crumbs?: { name: string; path?: string }[];
+  // Share image under public/, e.g. /og/ko/questions/hijab.png. Falls back to the site-wide image.
+  image?: string;
+  type?: 'website' | 'article';
+  noindex?: boolean;
+  // Source file of the page's main content, for the "last updated" date given to search engines.
+  source?: string;
 }
-const { title, lang = 'ko', nextStep = true, jsonLd } = Astro.props;
+const { title, lang = 'ko', nextStep = true, crumbs, type = 'website', noindex = false, source } = Astro.props;
 const t = UI[lang];
 const description = Astro.props.description ?? t.description;
 const fullTitle = title ? `${title} | ${t.siteName}` : `${t.siteName} | ${t.tagline}`;
@@ -21,6 +34,25 @@ const path = Astro.url.pathname.slice(basePath.length) || '/';
 const canonical = new URL(basePath + path, Astro.site);
 const other = path.startsWith('/404') ? { lang: 'en' as Lang, path: '/en/' } : switchPath(path);
 const alt = (p: string) => new URL(basePath + p, Astro.site);
+const abs = (p: string) => new URL(basePath + p, Astro.site).href;
+const defaultImage = `/og/${lang}/default.png`;
+const image = Astro.props.image && existsSync(`public${Astro.props.image}`) ? Astro.props.image : defaultImage;
+const shareTitle = Astro.props.shareTitle ?? title;
+const imageAlt = shareTitle ?? `${t.siteName} | ${t.tagline}`;
+const modified = type === 'article' && source ? lastModified(source) : undefined;
+const extra = Astro.props.jsonLd ? (Array.isArray(Astro.props.jsonLd) ? Astro.props.jsonLd : [Astro.props.jsonLd]) : [];
+const breadcrumbLd = crumbs && {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: [{ name: t.home, path: L0('/') }, ...crumbs].map((c, i, arr) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    name: c.name,
+    ...(c.path || i === arr.length - 1 ? { item: c.path ? abs(c.path) : canonical.href } : {}),
+  })),
+};
+function L0(p: string) { return localePath(lang, p); }
+const ld = [...extra, ...(breadcrumbLd ? [breadcrumbLd] : [])];
 const koPath = lang === 'ko' ? path : other.path;
 const enPath = lang === 'en' ? path : other.path;
 // Visitor counts: only on the built site, and only once a token is set in src/config.ts.
@@ -42,23 +74,40 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && <link rel="canonical" href={canonical} />}
     <link rel="alternate" hreflang="ko" href={alt(koPath)} />
     <link rel="alternate" hreflang="en" href={alt(enPath)} />
     <link rel="alternate" hreflang="x-default" href={alt(koPath)} />
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={type} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'ko_KR'} />
     <meta property="og:site_name" content={t.siteName} />
-    <meta property="og:title" content={title ?? t.siteName} />
+    <meta property="og:title" content={shareTitle ?? t.siteName} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
+    <meta property="og:locale:alternate" content={lang === 'en' ? 'ko_KR' : 'en_US'} />
+    <meta property="og:image" content={abs(image)} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={imageAlt} />
+    {modified && <meta property="article:modified_time" content={modified} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={shareTitle ?? t.siteName} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={abs(image)} />
+    {SITE.verify.google && <meta name="google-site-verification" content={SITE.verify.google} />}
+    {SITE.verify.naver && <meta name="naver-site-verification" content={SITE.verify.naver} />}
+    {SITE.verify.bing && <meta name="msvalidate.01" content={SITE.verify.bing} />}
+    <link rel="alternate" type="application/rss+xml" title={t.siteName} href={localePath(lang, '/rss.xml')} />
     <meta name="theme-color" content="#2f6b5e" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="manifest" href="/manifest.webmanifest" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
     <slot name="head" />
-    {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
+    {ld.map((x) => <script type="application/ld+json" set:html={JSON.stringify(x)} />)}
     {cfToken && (
       <script is:inline type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon={JSON.stringify({ token: cfToken })} />
     )}
@@ -88,6 +137,7 @@ const nav = [
         </div>
         <div>
           <a href={L('/about/')}>{t.footerAbout}</a> · <a href={L('/ask/')}>{t.footerContact}</a>
+          {SITE.instagram && <> · <a href={SITE.instagram} rel="me">Instagram</a></>}
         </div>
       </div>
     </footer>

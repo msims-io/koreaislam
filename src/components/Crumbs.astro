@@ -1,0 +1,23 @@
+---
+// Visible breadcrumb trail. Pass the same list to <Base crumbs> so search engines get it too.
+import { UI, localePath, type Lang } from '../i18n';
+interface Props { items: { name: string; path?: string }[]; lang?: Lang }
+const { items, lang = 'ko' } = Astro.props;
+const t = UI[lang];
+const all = [{ name: t.home, path: localePath(lang, '/') }, ...items];
+---
+<nav class="crumbs" aria-label={t.crumbsLabel}>
+  <ol>
+    {all.map((c, i) => (
+      <li>{i < all.length - 1 && c.path ? <a href={c.path}>{c.name}</a> : <span aria-current="page">{c.name}</span>}</li>
+    ))}
+  </ol>
+</nav>
+<style>
+  .crumbs { margin: 0 0 14px; font-size: 0.9rem; }
+  .crumbs ol { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 4px; }
+  .crumbs li { color: var(--muted); }
+  .crumbs li + li::before { content: '›'; margin-right: 4px; color: var(--muted); }
+  .crumbs a { color: var(--accent); font-weight: 600; text-decoration: none; }
+  .crumbs span { display: inline-block; max-width: 28ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; vertical-align: bottom; }
+</style>

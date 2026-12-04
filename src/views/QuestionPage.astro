@@ -2,30 +2,62 @@
 import { render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import QuestionCard from '../components/QuestionCard.astro';
+import Crumbs from '../components/Crumbs.astro';
 import { UI, localePath, type Lang } from '../i18n';
+import { QUESTION_LINKS } from '../data/links';
+import { VERSES, THEMES } from '../data/verses';
+import { SURAHS } from '../data/surahs';
+import { lastModified } from '../lib/lastmod';
 
 interface Props { q: any; all: any[]; lang: Lang }
 const { q, all, lang } = Astro.props;
 const t = UI[lang];
 const { Content } = await render(q);
+const en = lang === 'en';
+const L = (p: string) => localePath(lang, p);
 const related = (q.data.related as string[]).map((id) => all.find((x) => x.id === id)).filter(Boolean);
+// Other questions in the same section that are not already listed as related.
+const sameSection = all
+  .filter((x) => x.data.category === q.data.category && x.id !== q.id && !q.data.related.includes(x.id))
+  .sort((a, b) => a.data.order - b.data.order);
+const links = QUESTION_LINKS[q.id] ?? { themes: [], surahs: [] };
+const verses = links.themes
+  .map((th) => ({ th, v: VERSES.find((v) => v.theme === th && !v.hadith) }))
+  .filter((x) => x.v);
+const surahs = links.surahs.map((slug) => SURAHS.find((s) => s.slug === slug)).filter((s) => s !== undefined);
+const source = `src/content/${en ? 'questions-en' : 'questions'}/${q.id}.md`;
+const modified = lastModified(source);
+const cat = t.categories[q.data.category as keyof typeof t.categories];
+const crumbs = [
+  { name: t.q.section, path: L('/questions/') },
+  { name: cat, path: L(`/questions/#${q.data.category}`) },
+  { name: q.data.title },
+];
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
   inLanguage: lang,
+  name: q.data.title,
+  ...(modified ? { dateModified: modified } : {}),
+  isPartOf: { '@type': 'WebSite', name: t.siteName, url: new URL(L('/'), Astro.site).href },
+  about: q.data.keywords.slice(0, 5).map((k: string) => ({ '@type': 'Thing', name: k })),
   mainEntity: [{ '@type': 'Question', name: q.data.title, acceptedAnswer: { '@type': 'Answer', text: q.data.answer } }],
 };
-const cat = t.categories[q.data.category as keyof typeof t.categories];
+const X = en
+  ? { verses: 'From the Quran on this topic', more: 'More verses on this theme', whole: 'Read a whole chapter', section: `More in “${cat}”`, quran: 'Quran' }
+  : { verses: '이 주제에 대한 꾸란 구절', more: '이 주제의 구절 더 보기', whole: '한 장 전체 읽기', section: `‘${cat}’의 다른 질문`, quran: '꾸란' };
 ---
-<Base title={q.data.title} description={q.data.answer} jsonLd={jsonLd} lang={lang}>
+<Base title={q.data.title} shareTitle={q.data.shareTitle} description={q.data.answer} jsonLd={jsonLd} lang={lang} crumbs={crumbs} type="article" image={`/og/${lang}/questions/${q.id}.png`} source={source}>
   <article class="prose">
-    <p class="eyebrow"><a href={localePath(lang, `/questions/#${q.data.category}`)}>{t.q.section} · {cat}</a></p>
+    <Crumbs items={crumbs} lang={lang} />
     <h1>{q.data.title}</h1>
     <div class="answer-box">
       <strong>{t.q.short}</strong>
       <p>{q.data.answer}</p>
     </div>
+    <Fragment set:html="<!--al-start-->" />
     <Content />
+    <Fragment set:html="<!--al-end-->" />
     {q.data.sources.length > 0 && (
       <div class="sources">
         <strong>{t.q.sources}</strong>
@@ -37,6 +69,27 @@ const cat = t.categories[q.data.category as keyof typeof t.categories];
       </div>
     )}
   </article>
+  {(verses.length > 0 || surahs.length > 0) && (
+    <section class="container more-block">
+      <h2>{X.verses}</h2>
+      <div class="grid">
+        {verses.map(({ th, v }) => (
+          <a class="card card-link verse-card" href={L(`/verses/#${th}`)}>
+            <span class="theme-name">{en ? THEMES[th].en : THEMES[th].ko}</span>
+            <p class="quote">“{en ? v!.en : v!.ko}”</p>
+            <span class="ref">{X.quran} {v!.ref} · {X.more} ›</span>
+          </a>
+        ))}
+        {surahs.map((s) => (
+          <a class="card card-link verse-card" href={L(`/verses/${s.slug}/`)}>
+            <span class="theme-name">{X.whole}</span>
+            <h3>{en ? s.name.en : s.name.ko} <span class="muted">· {en ? s.meaning.en : s.meaning.ko}</span></h3>
+            <p>{en ? s.card.en : s.card.ko}</p>
+          </a>
+        ))}
+      </div>
+    </section>
+  )}
   {related.length > 0 && (
     <section class="container" style="margin-top:48px">
       <h2 style="font-size:1.15rem">{t.q.related}</h2>
@@ -45,4 +98,24 @@ const cat = t.categories[q.data.category as keyof typeof t.categories];
       </div>
     </section>
   )}
+  {sameSection.length > 0 && (
+    <section class="container more-block">
+      <h2>{X.section}</h2>
+      <ul class="more-list">
+        {sameSection.map((x) => <li><a href={L(`/questions/${x.id}/`)}>{x.data.title}</a></li>)}
+      </ul>
+    </section>
+  )}
 </Base>
+<style>
+  .more-block { margin-top: 48px; }
+  .more-block h2 { font-size: 1.15rem; }
+  .verse-card { display: flex; flex-direction: column; gap: 8px; }
+  .theme-name { font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+  .quote { margin: 0; font-size: 1.05rem; line-height: 1.7; font-weight: 500; color: var(--text); }
+  .ref { margin-top: auto; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+  .verse-card h3 { margin: 0; }
+  .verse-card h3 .muted { font-weight: 500; }
+  .more-list { padding-left: 1.2em; margin: 0; }
+  .more-list li { margin: 6px 0; }
+</style>
