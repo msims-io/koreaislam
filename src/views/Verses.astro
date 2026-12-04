@@ -1,7 +1,8 @@
 ---
 import Base from '../layouts/Base.astro';
 import { VERSES, THEMES, type VerseTheme } from '../data/verses';
-import { type Lang } from '../i18n';
+import { SURAHS } from '../data/surahs';
+import { localePath, type Lang } from '../i18n';
 interface Props { lang?: Lang }
 const { lang = 'ko' } = Astro.props;
 const en = lang === 'en';
@@ -13,6 +14,8 @@ const T = en
       quran: 'Quran',
       draft: 'These are plain-language renderings made for this site and are still being checked by a scholar against the Arabic. Some are excerpts from longer verses.',
       jump: 'Themes',
+      whole: 'Whole chapters',
+      wholeSub: 'Two short chapters every Muslim knows by heart, in Arabic with pronunciation and meaning',
     }
   : {
       title: '마음에 닿는 구절',
@@ -21,13 +24,32 @@ const T = en
       quran: '꾸란',
       draft: '이 사이트를 위해 쉬운 말로 옮긴 번역이며, 학자가 아랍어 원문과 대조해 검토하는 중이에요. 일부는 긴 구절의 한 부분이에요.',
       jump: '주제',
+      whole: '한 장 전체 읽기',
+      wholeSub: '모든 무슬림이 외우는 짧은 두 장을 아랍어 원문, 읽는 법, 뜻과 함께',
     };
+const L = (p: string) => localePath(lang, p);
 const themes = Object.keys(THEMES) as VerseTheme[];
 ---
 <Base title={T.title} description={T.desc} lang={lang}>
+  <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
+  <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap" />
   <div class="container">
     <h1>{T.title}</h1>
     <p class="muted intro">{T.intro}</p>
+    <section class="whole" aria-labelledby="whole-h">
+      <h2 id="whole-h">{T.whole}</h2>
+      <p class="muted sub">{T.wholeSub}</p>
+      <div class="surahs">
+        {SURAHS.map((s) => (
+          <a class="card card-link surah" href={L(`/verses/${s.slug}/`)}>
+            <span class="ar" lang="ar" dir="rtl">{s.arName}</span>
+            <h3>{en ? s.name.en : s.name.ko} <span class="muted">· {en ? s.meaning.en : s.meaning.ko}</span></h3>
+            <p>{en ? s.card.en : s.card.ko}</p>
+          </a>
+        ))}
+      </div>
+    </section>
     <nav class="chips" aria-label={T.jump}>
       {themes.map((k) => <a class="chip" href={`#${k}`}>{en ? THEMES[k].en : THEMES[k].ko}</a>)}
     </nav>
@@ -59,5 +81,10 @@ const themes = Object.keys(THEMES) as VerseTheme[];
   .verse { margin: 0; background: var(--surface); border-radius: var(--radius-lg); padding: 28px 26px 22px; display: flex; flex-direction: column; justify-content: space-between; gap: 18px; }
   .verse blockquote { margin: 0; font-size: 1.18rem; line-height: 1.75; font-weight: 500; letter-spacing: -0.02em; color: var(--text); }
   .verse figcaption { font-size: 0.88rem; font-weight: 600; color: var(--accent); }
+  .whole { margin-top: 32px; }
+  .whole h2 { margin: 0 0 4px; }
+  .surahs { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .surah .ar { display: block; font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: 1.9rem; line-height: 1.5; color: var(--accent); margin-bottom: 6px; text-align: left; }
+  .surah h3 .muted { font-weight: 500; }
   .draft { margin-top: 40px; max-width: 720px; }
 </style>

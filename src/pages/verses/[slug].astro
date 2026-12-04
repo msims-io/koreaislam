@@ -1,0 +1,7 @@
+---
+import Surah from '../../views/Surah.astro';
+import { SURAHS } from '../../data/surahs';
+export const getStaticPaths = () => SURAHS.map((surah) => ({ params: { slug: surah.slug }, props: { surah } }));
+const { surah } = Astro.props;
+---
+<Surah surah={surah} />

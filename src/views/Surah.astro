@@ -1,0 +1,99 @@
+---
+import Base from '../layouts/Base.astro';
+import { BISMILLAH, type Surah } from '../data/surahs';
+import { localePath, type Lang } from '../i18n';
+interface Props { surah: Surah; lang?: Lang }
+const { surah: s, lang = 'ko' } = Astro.props;
+const en = lang === 'en';
+const L = (p: string) => localePath(lang, p);
+const T = en
+  ? {
+      chapter: `Chapter ${s.number} of the Quran · ${s.verses.length} verses`,
+      back: 'All verses',
+      opening: 'Every chapter but one opens with these words. Here they are said before the first verse.',
+      related: 'Read next',
+      draft: 'The Arabic is the standard Uthmani text. The pronunciation and meaning are plain-language renderings made for this site and are still being checked by a scholar. No translation can carry the full meaning of the Arabic.',
+    }
+  : {
+      chapter: `꾸란 ${s.number}장 · ${s.verses.length}구절`,
+      back: '구절 모아 보기',
+      opening: '꾸란의 한 장을 빼고 모든 장이 이 말로 시작해요. 첫 구절 앞에 이렇게 외워요.',
+      related: '함께 읽어 보세요',
+      draft: '아랍어는 표준 우스마니 본문이에요. 읽는 법과 뜻은 이 사이트를 위해 쉬운 말로 옮긴 것이며, 학자가 검토하는 중이에요. 어떤 번역도 아랍어 원문의 뜻을 다 담을 수는 없어요.',
+    };
+const title = en ? `${s.name.en} (${s.meaning.en})` : `${s.name.ko} (${s.meaning.ko})`;
+const pron = (v: { koPron: string; translit: string }) => (en ? v.translit : v.koPron);
+---
+<Base title={title} description={en ? s.card.en : s.card.ko} lang={lang}>
+  <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
+  <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap" />
+  <div class="container surah">
+    <p class="crumb"><a href={L('/verses/')}>‹ {T.back}</a></p>
+    <header class="head">
+      <p class="ar-name" lang="ar" dir="rtl">{s.arName}</p>
+      <h1>{title}</h1>
+      <p class="muted meta">{T.chapter}</p>
+    </header>
+    <div class="intro">
+      {(en ? s.intro.en : s.intro.ko).map((p) => <p>{p}</p>)}
+    </div>
+
+    {s.bismillah && (
+      <figure class="ayah opening">
+        <p class="ar" lang="ar" dir="rtl">{BISMILLAH.ar}</p>
+        <p class="pron">{pron(BISMILLAH)}</p>
+        <p class="mean">{en ? BISMILLAH.en : BISMILLAH.ko}</p>
+        <figcaption class="muted">{T.opening}</figcaption>
+      </figure>
+    )}
+
+    <ol class="ayahs">
+      {s.verses.map((v, i) => (
+        <li class="ayah" id={`v${i + 1}`}>
+          <span class="num" aria-hidden="true">{i + 1}</span>
+          <p class="ar" lang="ar" dir="rtl">{v.ar}</p>
+          <p class="pron" lang={en ? undefined : 'ko'}>{pron(v)}</p>
+          <p class="mean">{en ? v.en : v.ko}</p>
+        </li>
+      ))}
+    </ol>
+
+    {s.after && <p class="after">{en ? s.after.en : s.after.ko}</p>}
+
+    {s.related.length > 0 && (
+      <section class="related">
+        <h2>{T.related}</h2>
+        <div class="rows">
+          {s.related.map((r) => <a href={L(`/questions/${r.id}/`)}>{en ? r.en : r.ko}</a>)}
+        </div>
+      </section>
+    )}
+
+    <p class="notice draft">{T.draft}</p>
+  </div>
+</Base>
+<style>
+  .surah { max-width: 760px; }
+  .crumb { margin: 0 0 20px; font-size: 0.95rem; font-weight: 600; }
+  .crumb a { text-decoration: none; }
+  .head { margin-bottom: 8px; }
+  .ar-name { font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: 2.6rem; line-height: 1.6; margin: 0; color: var(--accent); text-align: left; }
+  .head h1 { margin: 0 0 6px; }
+  .meta { margin: 0; font-size: 0.95rem; }
+  .intro { margin-top: 20px; }
+  .intro p { line-height: 1.8; }
+  .ayahs { list-style: none; padding: 0; margin: 36px 0 0; display: grid; gap: 14px; }
+  .ayah { position: relative; margin: 0; background: var(--surface); border-radius: var(--radius-lg); padding: 26px 26px 22px; scroll-margin-top: 84px; }
+  .opening { margin-top: 36px; }
+  .num { position: absolute; top: 22px; left: 22px; width: 30px; height: 30px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); font-size: 0.85rem; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; }
+  .ar { font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: clamp(1.6rem, 5vw, 2.05rem); line-height: 2.1; margin: 0 0 12px; padding-left: 44px; color: var(--text); text-align: right; }
+  .opening .ar { padding-left: 0; text-align: center; }
+  .pron { margin: 0 0 8px; color: var(--accent-strong); font-weight: 600; font-size: 1rem; line-height: 1.6; }
+  .mean { margin: 0; font-size: 1.12rem; line-height: 1.75; font-weight: 500; letter-spacing: -0.02em; }
+  .opening figcaption { margin-top: 12px; font-size: 0.88rem; }
+  .after { margin: 18px 4px 0; color: var(--muted); }
+  .related { margin-top: 44px; }
+  .related h2 { margin-top: 0; }
+  .draft { margin-top: 40px; }
+</style>
