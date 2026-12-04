@@ -6,7 +6,7 @@ category: life
 order: 1
 featured: true
 keywords: [halal meaning, halal food, halal certification terrorism, muslims pork, halal]
-related: [ramadan, prayer, mosque-neighborhood]
+related: [pork, alcohol, ramadan]
 sources:
   - "Qur'an 2:168, 2:173, 5:90"
 ---

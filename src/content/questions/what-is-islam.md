@@ -5,7 +5,7 @@ category: basics
 order: 1
 featured: true
 keywords: [이슬람이란, 이슬람교, 무슬림 뜻, 이슬람 뜻, 이슬람 믿음]
-related: [allah, jesus, prayer]
+related: [muhammad, quran, allah]
 sources:
   - 꾸란 112장 (순수장), 2:136
   - Pew Research Center, The Changing Global Religious Landscape (2017)

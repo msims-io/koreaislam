@@ -5,7 +5,7 @@ category: basics
 order: 1
 featured: true
 keywords: [what is islam, muslim meaning, islam meaning, islamic beliefs]
-related: [allah, jesus, prayer]
+related: [muhammad, quran, allah]
 sources:
   - "Qur'an 112 (al-Ikhlas), 2:136"
   - Pew Research Center, The Changing Global Religious Landscape (2017)

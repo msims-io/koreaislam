@@ -4,7 +4,7 @@ answer: "The Qur'an permits up to four under strict conditions, but the same ver
 category: women
 order: 3
 keywords: [islam polygamy, muslim four wives, polygamy, islamic marriage]
-related: [women-rights, sharia, hijab]
+related: [marriage, women-rights, sharia]
 sources:
   - "Qur'an 4:3, 4:129"
   - Pew Research Center, Polygamy is rare around the world (2020)
