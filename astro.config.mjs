@@ -2,6 +2,7 @@ import { defineConfig } from 'astro/config';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { autolinkHtml } from './src/lib/autolink.mjs';
 
 // SITE_URL: the site's origin, e.g. https://msims-io.github.io or https://islam-algi.kr
 // BASE_PATH: sub-path when hosted under one, e.g. /gunggeumhan-islam (GitHub Pages project site). Empty for a custom domain.
@@ -9,13 +10,13 @@ import { fileURLToPath } from 'node:url';
 const site = (process.env.SITE_URL || 'https://example.kr').replace(/^http:\/\/(?!localhost)/, 'https://');
 const base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 
-// Pages and Markdown link with root paths like "/questions/". When the site lives under a
-// sub-path, prefix every root-relative href/src/action in the built HTML with it.
-const prefixBase = {
-  name: 'prefix-base',
+// After the build: (1) link the first mention of key words in question pages to the page that
+// explains them (src/lib/autolink.mjs), then (2) when the site lives under a sub-path, prefix every
+// root-relative href/src/action in the built HTML with it (pages and Markdown link with root paths like "/questions/").
+const postBuild = {
+  name: 'post-build',
   hooks: {
     'astro:build:done': async ({ dir }) => {
-      if (!base) return;
       const root = fileURLToPath(dir);
       const walk = async (d) => {
         for (const e of await readdir(d, { withFileTypes: true })) {
@@ -23,9 +24,15 @@ const prefixBase = {
           if (e.isDirectory()) await walk(p);
           else if (e.name.endsWith('.html')) {
             const s = await readFile(p, 'utf8');
-            const out = s.replace(/(href|src|action)="(\/(?!\/)[^"]*)"/g, (m, a, url) =>
-              url === base || url.startsWith(`${base}/`) ? m : `${a}="${base}${url}"`,
-            );
+            let out = s;
+            const rel = '/' + p.slice(root.length).replace(/\\/g, '/').replace(/^\//, '').replace(/index\.html$/, '');
+            const q = rel.match(/^(\/en)?\/questions\/[^/]+\/$/);
+            if (q) out = autolinkHtml(out, q[1] ? 'en' : 'ko', rel);
+            if (base) {
+              out = out.replace(/(href|src|action)="(\/(?!\/)[^"]*)"/g, (m, a, url) =>
+                url === base || url.startsWith(`${base}/`) ? m : `${a}="${base}${url}"`,
+              );
+            }
             if (out !== s) await writeFile(p, out);
           }
         }
@@ -39,5 +46,5 @@ export default defineConfig({
   site,
   base: base || undefined,
   trailingSlash: 'always',
-  integrations: [prefixBase],
+  integrations: [postBuild],
 });

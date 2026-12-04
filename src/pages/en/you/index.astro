@@ -1,7 +1,8 @@
 ---
 import Base from '../../../layouts/Base.astro';
+import { UI } from '../../../i18n';
 ---
-<Base title="Islam and you" description="Guides to Islam for Christians, people close to Buddhism, and people with no religion." lang="en">
+<Base crumbs={[{ name: UI.en.nav.you }]} image="/og/en/you.png" title="Islam and you" description="Guides to Islam for Christians, people close to Buddhism, and people with no religion." lang="en">
   <div class="container">
     <h1>Islam and you</h1>
     <p class="muted" style="max-width:620px">Everyone starts understanding Islam from a different place. Pick the path closest to you. None of them puts down another religion; each sets out what we share and where we differ, as they are.</p>

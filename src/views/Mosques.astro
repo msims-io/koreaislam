@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
 import { MOSQUES, REGIONS, REGIONS_EN } from '../data/mosques';
 import { SITE } from '../config';
 import { localePath, type Lang } from '../i18n';
@@ -74,8 +75,9 @@ const T = en
     };
 const ask = SITE.kakaoUrl || localePath(lang, '/ask/');
 ---
-<Base title={T.title} description={T.desc} nextStep={false} lang={lang}>
+<Base title={T.title} description={T.desc} nextStep={false} lang={lang} crumbs={[{ name: T.title }]} image={`/og/${lang}/mosques.png`}>
   <div class="container">
+    <Crumbs items={[{ name: T.title }]} lang={lang} />
     <h1>{T.title}</h1>
     <p class="muted" style="max-width:640px">{T.intro}</p>
     <p class="notice">{T.notice} <a href={localePath(lang, '/ask/')}>{T.noticeLink}</a>.</p>

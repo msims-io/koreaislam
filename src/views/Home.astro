@@ -5,6 +5,7 @@ import QuestionCard from '../components/QuestionCard.astro';
 import Icon from '../components/Icon.astro';
 import { localePath, type Lang } from '../i18n';
 import { VERSES } from '../data/verses';
+import { SITE } from '../config';
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -62,7 +63,33 @@ const T = lang === 'en'
       storyText: '전쟁터에서 다섯 살 고아를 발견해 딸처럼 돌본 튀르키예 군인, 그리고 60년 만의 재회. 한국 이슬람의 이야기는 여기서 시작돼요.',
       storyLink: '이야기 읽기',
     };
-const jsonLd = { '@context': 'https://schema.org', '@type': 'WebSite', name: lang === 'en' ? 'Islam Iyagi' : '이슬람 이야기', inLanguage: lang };
+const home = new URL(L('/'), Astro.site).href;
+const org = {
+  '@type': 'Organization',
+  '@id': new URL('/#org', Astro.site).href,
+  name: '이슬람 이야기',
+  alternateName: 'Islam Iyagi',
+  url: new URL('/', Astro.site).href,
+  logo: new URL('/icon-512.png', Astro.site).href,
+  ...(SITE.instagram ? { sameAs: [SITE.instagram] } : {}),
+};
+const jsonLd = [
+  { '@context': 'https://schema.org', ...org },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: lang === 'en' ? 'Islam Iyagi' : '이슬람 이야기',
+    alternateName: lang === 'en' ? '이슬람 이야기' : 'Islam Iyagi',
+    url: home,
+    inLanguage: lang,
+    publisher: { '@id': org['@id'] },
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: { '@type': 'EntryPoint', urlTemplate: `${new URL(L('/questions/'), Astro.site).href}?q={search_term_string}` },
+      'query-input': 'required name=search_term_string',
+    },
+  },
+];
 ---
 <Base jsonLd={jsonLd} lang={lang}>
   <section class="hero container">

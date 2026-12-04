@@ -1,7 +1,10 @@
 ---
 import Base from '../layouts/Base.astro';
-import { BISMILLAH, type Surah } from '../data/surahs';
-import { localePath, type Lang } from '../i18n';
+import Crumbs from '../components/Crumbs.astro';
+import { BISMILLAH, SURAHS, type Surah } from '../data/surahs';
+import { questionsForSurah } from '../data/links';
+import { UI, localePath, type Lang } from '../i18n';
+import { getCollection } from 'astro:content';
 interface Props { surah: Surah; lang?: Lang }
 const { surah: s, lang = 'ko' } = Astro.props;
 const en = lang === 'en';
@@ -12,6 +15,7 @@ const T = en
       back: 'All verses',
       opening: 'Every chapter but one opens with these words. Here they are said before the first verse.',
       related: 'Read next',
+      others: 'Other chapters',
       draft: 'The Arabic is the standard Uthmani text. The pronunciation and meaning are plain-language renderings made for this site and are still being checked by a scholar. No translation can carry the full meaning of the Arabic.',
     }
   : {
@@ -19,17 +23,24 @@ const T = en
       back: '구절 모아 보기',
       opening: '꾸란의 한 장을 빼고 모든 장이 이 말로 시작해요. 첫 구절 앞에 이렇게 외워요.',
       related: '함께 읽어 보세요',
+      others: '다른 장 읽기',
       draft: '아랍어는 표준 우스마니 본문이에요. 읽는 법과 뜻은 이 사이트를 위해 쉬운 말로 옮긴 것이며, 학자가 검토하는 중이에요. 어떤 번역도 아랍어 원문의 뜻을 다 담을 수는 없어요.',
     };
 const title = en ? `${s.name.en} (${s.meaning.en})` : `${s.name.ko} (${s.meaning.ko})`;
+const qs = await getCollection(en ? 'questionsEn' : 'questions');
+// Questions named on the chapter itself, then the ones that point to this chapter in links.ts.
+const relatedIds = [...new Set([...s.related.map((r) => r.id), ...questionsForSurah(s.slug)])];
+const relatedQs = relatedIds.map((id) => qs.find((q) => q.id === id)).filter((q) => q !== undefined);
+const others = SURAHS.filter((x) => x.slug !== s.slug);
+const crumbs = [{ name: UI[lang].nav.verses, path: L('/verses/') }, { name: en ? s.name.en : s.name.ko }];
 const pron = (v: { koPron: string; translit: string }) => (en ? v.translit : v.koPron);
 ---
-<Base title={title} description={en ? s.card.en : s.card.ko} lang={lang}>
+<Base title={title} description={en ? s.card.en : s.card.ko} lang={lang} crumbs={crumbs} type="article" image={`/og/${lang}/verses/${s.slug}.png`} source="src/data/surahs.ts">
   <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
   <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri+Quran&display=swap" />
   <div class="container surah">
-    <p class="crumb"><a href={L('/verses/')}>‹ {T.back}</a></p>
+    <Crumbs items={crumbs} lang={lang} />
     <header class="head">
       <p class="ar-name" lang="ar" dir="rtl">{s.arName}</p>
       <h1>{title}</h1>
@@ -61,11 +72,20 @@ const pron = (v: { koPron: string; translit: string }) => (en ? v.translit : v.k
 
     {s.after && <p class="after">{en ? s.after.en : s.after.ko}</p>}
 
-    {s.related.length > 0 && (
+    {relatedQs.length > 0 && (
       <section class="related">
         <h2>{T.related}</h2>
         <div class="rows">
-          {s.related.map((r) => <a href={L(`/questions/${r.id}/`)}>{en ? r.en : r.ko}</a>)}
+          {relatedQs.map((q) => <a href={L(`/questions/${q.id}/`)}>{q.data.title}</a>)}
+        </div>
+      </section>
+    )}
+    {others.length > 0 && (
+      <section class="related">
+        <h2>{T.others}</h2>
+        <div class="rows">
+          {others.map((o) => <a href={L(`/verses/${o.slug}/`)}>{en ? `${o.name.en} (${o.meaning.en})` : `${o.name.ko} (${o.meaning.ko})`}</a>)}
+          <a href={L('/verses/')}>{T.back}</a>
         </div>
       </section>
     )}
@@ -75,8 +95,6 @@ const pron = (v: { koPron: string; translit: string }) => (en ? v.translit : v.k
 </Base>
 <style>
   .surah { max-width: 760px; }
-  .crumb { margin: 0 0 20px; font-size: 0.95rem; font-weight: 600; }
-  .crumb a { text-decoration: none; }
   .head { margin-bottom: 8px; }
   .ar-name { font-family: 'Amiri Quran', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: 2.6rem; line-height: 1.6; margin: 0; color: var(--accent); text-align: left; }
   .head h1 { margin: 0 0 6px; }

@@ -1,5 +1,6 @@
 ---
 title: "Is Islam a religion of violence? Are Muslims terrorists?"
+shareTitle: "Is Islam a religion of violence?"
 answer: "No. The Qur'an teaches that killing one innocent person is like killing all of humanity, and Muslim scholars and organisations worldwide have repeatedly condemned terrorism as a crime against Islam. Most of the victims of terrorism are, in fact, Muslims."
 category: peace
 order: 1
