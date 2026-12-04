@@ -18,7 +18,7 @@ export const SITE = {
   // Search engine ownership checks. Paste only the code from the meta tag each one gives you
   // (the part inside content="..."). Empty = no tag. Google: search.google.com/search-console
   // (URL prefix > HTML tag). Naver: searchadvisor.naver.com (사이트 등록 > HTML 태그). Bing: bing.com/webmasters.
-  verify: { google: '', naver: '', bing: '' },
+  verify: { google: '', naver: '8ffa58b06ee21c9b5534abd65fbdb205e5e59ed6', bing: '' },
   // Full link to the Instagram profile, e.g. https://www.instagram.com/islam.iyagi/. Shown in the footer and
   // told to search engines as the site's official profile. Empty = hidden.
   instagram: '',
