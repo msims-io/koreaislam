@@ -5,7 +5,7 @@ category: life
 order: 2
 featured: true
 keywords: [why ramadan, ramadan meaning, ramadan dates, muslim fasting, iftar]
-related: [prayer, halal, what-is-islam]
+related: [zakat, prayer, halal]
 sources:
   - "Qur'an 2:183-185"
 ---

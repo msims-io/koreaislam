@@ -30,6 +30,7 @@ export const QUESTION_LINKS: Record<string, QuestionLinks> = {
   pork: { themes: ['animals'], surahs: [] },
   alcohol: { themes: ['comfort'], surahs: [] },
   marriage: { themes: ['family'], surahs: [] },
+  zakat: { themes: ['neighbours', 'mercy'], surahs: [] },
 };
 
 export const questionsForTheme = (theme: VerseTheme) =>
@@ -47,6 +48,7 @@ export const AUTOLINK: Record<'ko' | 'en', { re: string; to: string }[]> = {
     { re: '꾸란(?!\\s?\\d)', to: '/questions/quran/' },
     { re: '수니파|시아파', to: '/questions/sunni-shia/' },
     { re: '돼지고기', to: '/questions/pork/' },
+    { re: '자카트', to: '/questions/zakat/' },
     { re: '(?<![가-힣])술(?=[을이은도과만]|\\s)', to: '/questions/alcohol/' },
     { re: '무슬림과 (?:결혼|국제결혼)|국제결혼|서로 결혼', to: '/questions/marriage/' },
     { re: '알라(?!후)', to: '/questions/allah/' },
@@ -70,6 +72,7 @@ export const AUTOLINK: Record<'ko' | 'en', { re: string; to: string }[]> = {
     { re: "\\bQur(?:'|’|&#39;|&#x27;)an\\b(?!\\s?\\d)", to: '/questions/quran/' },
     { re: '\\bSunni\\b|\\bShia\\b', to: '/questions/sunni-shia/' },
     { re: '\\bpork\\b', to: '/questions/pork/' },
+    { re: '\\bzakat\\b', to: '/questions/zakat/' },
     { re: '\\balcohol\\b', to: '/questions/alcohol/' },
     { re: '\\bmarr(?:y|ying|iage) (?:a|to a) Muslim\\b|\\bmarriages between\\b|\\binternational marriage\\b', to: '/questions/marriage/' },
     { re: '\\bAllah\\b(?!u)', to: '/questions/allah/' },
