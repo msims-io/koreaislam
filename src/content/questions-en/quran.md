@@ -28,7 +28,7 @@ The first chapter, [Al-Fatiha](/en/verses/fatiha/), is a short prayer Muslims re
 
 ## How is it related to the Bible?
 
-Muslims believe God gave the Torah to Moses, the Psalms to David and the Gospel to Jesus. The Qur'an presents itself as the final revelation, confirming the ones before it.
+Muslims believe God gave the Torah to Moses, the Psalms to David and the Gospel to Jesus. The Qur’an is the final revelation, confirming the ones before it.
 
 > "He has sent down the Book to you with the truth, confirming what came before it. And He sent down the Torah and the Gospel before." (Qur'an 3:3)
 
