@@ -29,7 +29,6 @@ When the Prophet Muhammad (pbuh) passed away in 632, people disagreed about who 
 - **Sunni Muslims** held that the community should choose its leader, and accepted his close companion Abu Bakr as the first leader (*caliph*). "Sunni" means those who follow the Prophet's practice (*sunnah*).
 - **Shia Muslims** held that leadership belonged to Ali, the Prophet's cousin and son-in-law, and his descendants. "Shia" comes from *shi'at Ali*, "the party of Ali".
 
-Later, the death of Ali's son Husayn at Karbala in 680 became a memory of deep grief for Shia Muslims. *Ashura*, which Shia Muslims commemorate, marks that day.
 
 ## Where do they live today?
 
