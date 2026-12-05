@@ -6,7 +6,7 @@ category: life
 order: 1
 featured: true
 keywords: [할랄 뜻, 할랄 음식, 할랄 인증 테러, 무슬림 돼지고기, 할랄푸드]
-related: [ramadan, prayer, mosque-neighborhood]
+related: [pork, alcohol, ramadan]
 sources:
   - 꾸란 2:168, 2:173, 5:90
 ---

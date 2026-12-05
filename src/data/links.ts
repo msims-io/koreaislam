@@ -24,6 +24,12 @@ export const QUESTION_LINKS: Record<string, QuestionLinks> = {
   halal: { themes: ['animals'], surahs: [] },
   'islam-in-korea': { themes: ['neighbours', 'peace'], surahs: [] },
   'mosque-neighborhood': { themes: ['neighbours', 'peace'], surahs: ['fatiha'] },
+  muhammad: { themes: ['mercy', 'neighbours'], surahs: ['fatiha'] },
+  quran: { themes: ['near', 'purpose'], surahs: ['fatiha', 'ikhlas'] },
+  'sunni-shia': { themes: ['peace'], surahs: [] },
+  pork: { themes: ['animals'], surahs: [] },
+  alcohol: { themes: ['comfort'], surahs: [] },
+  marriage: { themes: ['family'], surahs: [] },
 };
 
 export const questionsForTheme = (theme: VerseTheme) =>
@@ -37,6 +43,12 @@ export const questionsForSurah = (slug: string) =>
 export const AUTOLINK: Record<'ko' | 'en', { re: string; to: string }[]> = {
   ko: [
     { re: '알라후 아크바르', to: '/questions/allahu-akbar/' },
+    { re: '무함마드', to: '/questions/muhammad/' },
+    { re: '꾸란(?!\\s?\\d)', to: '/questions/quran/' },
+    { re: '수니파|시아파', to: '/questions/sunni-shia/' },
+    { re: '돼지고기', to: '/questions/pork/' },
+    { re: '(?<![가-힣])술(?=[을이은도과만]|\\s)', to: '/questions/alcohol/' },
+    { re: '무슬림과 (?:결혼|국제결혼)|국제결혼|서로 결혼', to: '/questions/marriage/' },
     { re: '알라(?!후)', to: '/questions/allah/' },
     { re: '예수', to: '/questions/jesus/' },
     { re: '마리아', to: '/questions/mary/' },
@@ -54,6 +66,12 @@ export const AUTOLINK: Record<'ko' | 'en', { re: string; to: string }[]> = {
   ],
   en: [
     { re: '\\bAllahu Akbar\\b', to: '/questions/allahu-akbar/' },
+    { re: '\\bMuhammad\\b', to: '/questions/muhammad/' },
+    { re: "\\bQur(?:'|’|&#39;|&#x27;)an\\b(?!\\s?\\d)", to: '/questions/quran/' },
+    { re: '\\bSunni\\b|\\bShia\\b', to: '/questions/sunni-shia/' },
+    { re: '\\bpork\\b', to: '/questions/pork/' },
+    { re: '\\balcohol\\b', to: '/questions/alcohol/' },
+    { re: '\\bmarr(?:y|ying|iage) (?:a|to a) Muslim\\b|\\bmarriages between\\b|\\binternational marriage\\b', to: '/questions/marriage/' },
     { re: '\\bAllah\\b(?!u)', to: '/questions/allah/' },
     { re: '\\bJesus\\b', to: '/questions/jesus/' },
     { re: '\\bMary\\b', to: '/questions/mary/' },

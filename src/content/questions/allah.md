@@ -5,7 +5,7 @@ category: god
 order: 2
 featured: true
 keywords: [알라, 알라는 누구, 알라 하나님, 알라 뜻, 이슬람 신]
-related: [what-is-islam, jesus, allahu-akbar]
+related: [muhammad, jesus, quran]
 sources:
   - 꾸란 112장, 29:46
   - 아랍어 성경(반 다이크 역) 창세기 1:1

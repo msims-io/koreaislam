@@ -4,7 +4,7 @@ answer: "꾸란은 엄격한 조건 아래 최대 네 명까지 허락하지만,
 category: women
 order: 3
 keywords: [이슬람 일부다처제, 무슬림 아내 4명, 일부다처, 이슬람 결혼]
-related: [women-rights, sharia, hijab]
+related: [marriage, women-rights, sharia]
 sources:
   - 꾸란 4:3, 4:129
   - Pew Research Center, Polygamy is rare around the world (2020)

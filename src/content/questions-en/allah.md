@@ -5,7 +5,7 @@ category: god
 order: 2
 featured: true
 keywords: [allah, who is allah, allah god, allah meaning, god of islam]
-related: [what-is-islam, jesus, allahu-akbar]
+related: [muhammad, jesus, quran]
 sources:
   - "Qur'an 112, 29:46"
   - Arabic Bible (Van Dyck translation), Genesis 1:1
