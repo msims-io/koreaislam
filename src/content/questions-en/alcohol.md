@@ -30,7 +30,7 @@ It varies from person to person.
 - Some feel uncomfortable pouring or serving alcohol, or at gatherings centred on heavy drinking.
 - Some also avoid cooking wine (*mirin*), sauces made with alcohol, or even non-alcoholic beer.
 
-Not every Muslim keeps the rule, but respecting those who do is all it takes.
+Most Muslims keep this rule, and respecting it is all it takes.
 
 ## At a work dinner
 
