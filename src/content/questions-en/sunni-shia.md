@@ -1,6 +1,6 @@
 ---
 title: "What's the difference between Sunni and Shia? Are they different religions?"
-answer: "Sunni and Shia Muslims read the same Qur'an, pray to the same God five times a day, fast in Ramadan and go on pilgrimage to Mecca: they are one Islam. They first split over who should lead the community after the Prophet Muhammad (pbuh) died. About 85 to 90% of the world's Muslims are Sunni."
+answer: "Sunni and Shia Muslims read the same Qur'an, pray to the same God five times a day, fast in Ramadan and go on pilgrimage to Mecca: they are one Islam. They first split over who should lead the community after the Prophet Muhammad (pbuh) passed away. About 85 to 90% of the world's Muslims are Sunni."
 category: basics
 order: 3
 keywords: [sunni shia difference, sunni, shia, shiite, islamic sects, iran shia, saudi sunni]
@@ -24,7 +24,7 @@ On the pilgrimage, Sunni and Shia Muslims pray side by side. It's a little like 
 
 ## Why did they split?
 
-When the Prophet Muhammad (pbuh) died in 632, people disagreed about who should lead the community.
+When the Prophet Muhammad (pbuh) passed away in 632, people disagreed about who should lead the community.
 
 - **Sunni Muslims** held that the community should choose its leader, and accepted his close companion Abu Bakr as the first leader (*caliph*). "Sunni" means those who follow the Prophet's practice (*sunnah*).
 - **Shia Muslims** held that leadership belonged to Ali, the Prophet's cousin and son-in-law, and his descendants. "Shia" comes from *shi'at Ali*, "the party of Ali".

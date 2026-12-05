@@ -13,7 +13,7 @@ Many people have heard of the "Koran", but few have actually read it. In Arabic,
 
 ## How did it come about?
 
-Muslims believe the Qur'an is not a book written by a person but the word of God. They believe it was revealed bit by bit to the Prophet Muhammad (pbuh) through the angel Gabriel over twenty-three years, from around 610 to 632. Tradition says he could not read or write; he memorised what he received and passed it on, and his companions memorised it and wrote it down. After his death it was gathered into one volume under the first caliph, Abu Bakr, and under the third caliph, Uthman, a standard copy was made and sent to different regions.
+Muslims believe the Qur'an is not a book written by a person but the word of God. They believe it was revealed bit by bit to the Prophet Muhammad (pbuh) through the angel Gabriel over twenty-three years, from around 610 to 632. Tradition says he could not read or write; he memorised what he received and passed it on, and his companions memorised it and wrote it down. After he passed away it was gathered into one volume under the first caliph, Abu Bakr, and under the third caliph, Uthman, a standard copy was made and sent to different regions.
 
 ## What's in it?
 

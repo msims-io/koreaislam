@@ -18,7 +18,7 @@ Older Korean textbooks introduced the Prophet Muhammad (pbuh) as "Mahomet", the 
 - **An honest merchant**: as a young man he worked in the caravan trade, and people called him *al-Amin*, "the trustworthy one". At twenty-five he married Khadija, the businesswoman who had employed him.
 - **The first revelation**: around the age of forty, while praying in the cave of Hira near Mecca, he received the first revelation through the angel Gabriel, Muslims believe. The words revealed over the next twenty-three years are the Qur'an.
 - **Persecution and migration**: his call to abandon idols and worship the one God brought fierce persecution in Mecca. In 622 he migrated to Medina; that year is the first year of the Islamic calendar.
-- **His death**: he died in Medina in 632. He left no palace and no wealth, and lived simply in a house of mud brick.
+- **His passing**: he passed away in Medina in 632. He left no palace and no wealth, and lived simply in a house of mud brick.
 
 ## Do Muslims believe he was divine?
 
