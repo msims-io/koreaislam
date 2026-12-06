@@ -44,6 +44,8 @@ const T = lang === 'en'
       storyEyebrow: 'Korea and Islam', storyTitle: 'Ayla and the Turkish soldiers of the Korean War',
       storyText: 'A Turkish sergeant found a five-year-old orphan on the battlefield and raised her as his daughter. Sixty years later they met again. Islam\'s modern story in Korea begins here.',
       storyLink: 'Read the story',
+      story2Eyebrow: 'Brother countries', story2Title: 'Türkiye, Malaysia, Indonesia: Muslim countries today',
+      story2Text: 'From the Korean War to the 2002 World Cup, why Koreans and Turks call each other brothers, and how women study, work and lead across the Muslim world.',
     }
   : {
       eyebrow: '쉬운 말로 전하는 솔직한 답',
@@ -62,6 +64,8 @@ const T = lang === 'en'
       storyEyebrow: '한국과 이슬람', storyTitle: '아일라, 그리고 6·25 전쟁의 튀르키예 군인들',
       storyText: '전쟁터에서 다섯 살 고아를 발견해 딸처럼 돌본 튀르키예 군인, 그리고 60년 만의 재회. 한국 이슬람의 이야기는 여기서 시작돼요.',
       storyLink: '이야기 읽기',
+      story2Eyebrow: '형제의 나라', story2Title: '튀르키예, 말레이시아, 인도네시아: 오늘날의 무슬림 나라들',
+      story2Text: '6·25전쟁부터 2002년 월드컵까지, 한국과 튀르키예가 서로를 형제라 부르는 이유. 그리고 무슬림 나라에서 배우고, 일하고, 나라를 이끄는 여성들.',
     };
 const home = new URL(L('/'), Astro.site).href;
 const org = {
@@ -158,6 +162,12 @@ const jsonLd = [
       <p>{T.storyText}</p>
       <span class="story-link">{T.storyLink} ›</span>
     </a>
+    <a class="card card-link story" href={L('/questions/muslim-countries/')}>
+      <p class="eyebrow">{T.story2Eyebrow}</p>
+      <h3>{T.story2Title}</h3>
+      <p>{T.story2Text}</p>
+      <span class="story-link">{T.storyLink} ›</span>
+    </a>
   </section>
 </Base>
 <style>
@@ -188,6 +198,7 @@ const jsonLd = [
   .verse blockquote { margin: 0; font-size: 1.18rem; line-height: 1.75; font-weight: 500; letter-spacing: -0.02em; }
   .verse figcaption { font-size: 0.88rem; font-weight: 600; color: var(--accent); }
   .story { background: var(--accent-soft); }
+  .story + .story { margin-top: 14px; }
   .story:hover { background: var(--accent-soft); }
   .story h3 { font-size: 1.35rem; }
   .story p:not(.eyebrow) { color: var(--text-2); max-width: 620px; }

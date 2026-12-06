@@ -5,7 +5,7 @@ category: women
 order: 2
 featured: true
 keywords: [islam women rights, islam discrimination against women, muslim women, gender equality islam]
-related: [hijab, polygamy, sharia]
+related: [hijab, muslim-countries, polygamy, sharia]
 sources:
   - "Qur'an 4:1, 4:7, 33:35, 49:13"
   - Sahih al-Bukhari (a woman's consent in marriage), Sunan Ibn Majah (duty to seek knowledge), Jami' at-Tirmidhi (the best of you to their wives)
@@ -33,5 +33,7 @@ The Prophet (pbuh) also said: "The best of you are those who are best to their w
 ## So why is reality different?
 
 Honestly, in some Muslim-majority countries women do face discrimination. Among its strongest critics are Muslim women in those countries. They are not asking to abandon Islam; they are saying, "give us back the rights Islam originally gave us."
+
+There are also many Muslim-majority countries where women study, work and lead, from Türkiye to Malaysia and Indonesia: see [What are Muslim-majority countries like today?](/en/questions/muslim-countries/)
 
 A religion's teaching and the reality of societies that follow it are not always the same. Seeing that gap is the first step to understanding Islam fairly.

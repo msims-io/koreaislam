@@ -5,7 +5,7 @@ category: women
 order: 1
 featured: true
 keywords: [히잡 이유, 히잡 강제, 부르카, 니캅, 차도르, 히잡 뜻]
-related: [women-rights, polygamy, what-is-islam]
+related: [women-rights, muslim-countries, polygamy, what-is-islam]
 sources:
   - 꾸란 24:30-31, 33:59, 2:256
 ---
@@ -34,4 +34,4 @@ sources:
 
 꾸란은 "종교에는 강요가 없다"(2:256)고 말해요. 억지로 쓴 히잡은 신앙의 의미가 없다고 보는 무슬림이 많습니다. 어떤 나라가 법으로 히잡을 강요하는 것은 그 나라 정부의 정치적 선택이고, 그 나라 안에서도, 전 세계 무슬림 사이에서도 이에 반대하는 목소리가 많아요.
 
-한국에 사는 무슬림 여성 가운데에도 히잡을 쓰는 사람과 쓰지 않는 사람이 모두 있어요. 그것은 각자의 선택입니다.
+한국에 사는 무슬림 여성 가운데에도 히잡을 쓰는 사람과 쓰지 않는 사람이 모두 있어요. 그것은 각자의 선택입니다. 튀르키예, 말레이시아, 인도네시아 같은 나라에서도 마찬가지예요. [오늘날 무슬림 나라들은 어떤 모습인가요?](/questions/muslim-countries/)
