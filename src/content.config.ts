@@ -26,6 +26,8 @@ const schema = () =>
     keywords: z.array(z.string()).default([]),
     related: z.array(z.string()).default([]),
     sources: z.array(z.string()).default([]),
+    // Extra short questions and answers shown at the end of the page and added to its FAQ structured data (search snippets).
+    faq: z.array(z.object({ q: z.string(), a: z.string() })).default([]),
     // 학자 검토를 마치면 true로 바꿉니다.
     reviewed: z.boolean().default(false),
   });

@@ -5,7 +5,7 @@ category: korea
 order: 1
 featured: true
 keywords: [history of islam in korea, korean muslims, turkish soldiers korean war, seoul central mosque, itaewon mosque]
-related: [what-is-islam, mosque-neighborhood, violence]
+related: [muslim-countries, what-is-islam, mosque-neighborhood, violence]
 sources:
   - Korea Muslim Federation (koreaislam.org)
   - Korea Times, "Korea Muslim Federation celebrates 70 years" (2025)
@@ -21,7 +21,7 @@ Many people think of Islam as an unfamiliar religion that arrived recently, but 
 
 ## The Korean War and the Turkish soldiers
 
-Modern Islam in Korea began with the Korean War. The Turkish Brigade, part of the UN forces, sent close to 15,000 soldiers and suffered heavy losses defending Korea. Even during the war, they set up an orphanage and cared for war orphans.
+Modern Islam in Korea began with the Korean War. The Turkish Brigade, part of the UN forces, sent close to 15,000 soldiers and suffered heavy losses defending Korea. Even during the war, they set up an orphanage and cared for war orphans. To this day Koreans and Turks call each other "brother countries": [more about Türkiye and Korea](/en/questions/muslim-countries/).
 
 ## The story of Ayla
 
