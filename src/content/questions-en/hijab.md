@@ -34,4 +34,4 @@ There is a difference worth being honest about. A nun's habit belongs to women w
 
 The Qur'an says, "There is no compulsion in religion" (2:256). Many Muslims believe a hijab worn under force has no religious meaning. When a country forces women to wear it by law, that is a political choice by its government, and many voices within that country, and among Muslims worldwide, oppose it.
 
-Among Muslim women living in Korea, some wear the hijab and some don't. It is each person's choice. The same is true in countries like Türkiye, Malaysia and Indonesia: see [What are Muslim-majority countries like today?](/en/questions/muslim-countries/)
+Among Muslim women living in Korea, some wear the hijab and some don't. It is each person's choice. The same is true in countries like Türkiye, Malaysia and Indonesia: see [What are Muslim countries like today?](/en/questions/muslim-countries/)

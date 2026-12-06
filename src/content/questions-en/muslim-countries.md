@@ -1,12 +1,21 @@
 ---
-title: "What are Muslim-majority countries like today?"
-answer: "Türkiye, Korea's \"brother country\" since the Korean War, is one of around 50 Muslim-majority countries, and each of them is different. In Türkiye, Malaysia and Indonesia, more women than men are at university, and Pakistan, Bangladesh, Türkiye and Indonesia have all been led by women. Some women wear the hijab and some don't, and many of these countries are close partners of Korea."
-shareTitle: "Muslim countries today"
+title: "What are Muslim countries like today? From Türkiye, Korea's brother country"
+answer: "Türkiye (Turkey), Korea's \"brother country\" since the Korean War, is one of around 50 Muslim-majority countries, and each of them is different. In Türkiye, Malaysia and Indonesia, more women than men are at university, and Pakistan, Bangladesh, Türkiye and Indonesia have all been led by women. Some women wear the hijab and some don't, and many of these countries are close partners of Korea."
+shareTitle: "Türkiye, Korea's brother country, and Muslim countries today"
 category: women
 order: 3
 featured: true
-keywords: [turkiye korea brother country, turkey korean war, muslim countries, islamic countries women, turkiye women, malaysia women, indonesia women, muslim female prime minister, muslim woman president, hijab choice]
+keywords: [turkiye korea brother country, turkey korea brother country, why turkey korea brothers, turkey korean war, muslim countries women, muslim woman president, country with most muslims, muslim countries, islamic countries women, turkiye women, malaysia women, indonesia women, muslim female prime minister, muslim woman president, hijab choice]
 related: [hijab, women-rights, islam-in-korea]
+faq:
+  - q: "Why do Koreans call Türkiye (Turkey) a brother country?"
+    a: "Türkiye sent about 15,000 soldiers to defend Korea in the Korean War, and 721 of them lost their lives. The bond continued through the Turkish soldiers' care for war orphans (the film Ayla), the friendship shown at the 2002 World Cup, and Korea's rescue team after the 2023 earthquake."
+  - q: "Have Muslim-majority countries had women presidents or prime ministers?"
+    a: "Yes. Women have led Pakistan (Benazir Bhutto, 1988), Bangladesh (Khaleda Zia, Sheikh Hasina), Türkiye (Tansu Çiller, 1993), Indonesia (Megawati, 2001), Kyrgyzstan, Kosovo and Tunisia."
+  - q: "Do all women in Muslim countries have to wear the hijab?"
+    a: "No. In many Muslim-majority countries, including Türkiye, Indonesia, Malaysia and Central Asia, wearing the hijab is a personal choice: some women wear it and some don't. The Qur'an says, 'There is no compulsion in religion' (2:256)."
+  - q: "Which country has the most Muslims?"
+    a: "Indonesia, with more than 230 million Muslims. It is also one of the countries with the most K-pop fans in the world."
 sources:
   - "FIFA, \"La fraternité l'emporte sur la rivalité\" (2002 World Cup third-place match)"
   - "Korea.net, Korea's emergency relief team to Türkiye (2023, 118 members)"
@@ -25,9 +34,9 @@ When people in Korea hear "Muslim country", many picture desert, war, and women 
 
 Here are some of them, as they are today, starting with the one closest to Korea.
 
-## Türkiye: Korea's "brother country"
+## Türkiye (Turkey): why is it Korea's "brother country"?
 
-Of all Muslim-majority countries, none is closer to Korea than Türkiye. Turks and Koreans call each other "brother countries" (형제의 나라, *kardeş ülke*), and the bond was made in blood.
+Of all Muslim-majority countries, none is closer to Korea than Türkiye, the country long known in English as Turkey. Turks and Koreans call each other "brother countries" (형제의 나라, *kardeş ülke*), and the bond was made in blood.
 
 **The Korean War.** Türkiye sent about 15,000 soldiers to defend Korea, one of the largest contingents in the UN forces, and 721 of them lost their lives. In November 1950, at Kunu-ri, the Turkish Brigade was surrounded by Chinese forces and fought for days, holding them back so that other UN units were not cut off. Many Turkish soldiers are buried at the UN Memorial Cemetery in Busan. During the war the Turkish soldiers also ran a school for orphans in Suwon, and one of them, Sergeant Süleyman, raised a lost Korean girl he named Ayla. Their story became the film *Ayla* (2017). [Read the story of Ayla](/en/questions/islam-in-korea/)
 
@@ -40,13 +49,13 @@ Of all Muslim-majority countries, none is closer to Korea than Türkiye. Turks a
 **Women in Türkiye.** Turkish women won the right to vote in national elections in 1934, earlier than women in France or Italy. Sabiha Gökçen, trained in the 1930s, is remembered as one of the world's first women combat pilots, and Tansu Çiller became prime minister in 1993. Today more women than men are enrolled at Turkish universities. Walk through Istanbul and you'll see women with and without the hijab studying, working and spending time together.
 
 
-## Women at university and at work
+## Women in Muslim countries: at university and at work
 
 In many Muslim-majority countries, more women than men now go to university. According to World Bank figures, Malaysia has about 1.3 women for every man enrolled in higher education, Indonesia about 1.2, and Türkiye and Saudi Arabia also have more women than men.
 
 Women run central banks, ministries and space programmes. Zeti Akhtar Aziz led Malaysia's central bank for 16 years (2000-2016). In the UAE, Sarah Al Amiri led the science team of the "Hope" probe, which reached Mars in 2021, and became a government minister.
 
-## Countries led by women
+## Muslim countries led by women
 
 Many people are surprised to learn how many Muslim-majority countries have elected a woman as head of government or state.
 
@@ -60,7 +69,7 @@ Many people are surprised to learn how many Muslim-majority countries have elect
 
 In Singapore, where Muslims are a minority, Halimah Yacob, a Muslim woman who wears the hijab, served as the country's first woman president (2017-2023).
 
-## The hijab: a choice, not a uniform
+## Do all women in Muslim countries wear the hijab?
 
 Walk down a street in Jakarta, Kuala Lumpur or Istanbul and you'll see women in a hijab walking alongside women without one, sometimes friends or sisters. Many women describe wearing it as their own decision, made as adults, as an expression of faith.
 

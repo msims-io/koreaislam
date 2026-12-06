@@ -34,6 +34,6 @@ The Prophet (pbuh) also said: "The best of you are those who are best to their w
 
 Honestly, in some Muslim-majority countries women do face discrimination. Among its strongest critics are Muslim women in those countries. They are not asking to abandon Islam; they are saying, "give us back the rights Islam originally gave us."
 
-There are also many Muslim-majority countries where women study, work and lead, from Türkiye to Malaysia and Indonesia: see [What are Muslim-majority countries like today?](/en/questions/muslim-countries/)
+There are also many Muslim-majority countries where women study, work and lead, from Türkiye to Malaysia and Indonesia: see [What are Muslim countries like today?](/en/questions/muslim-countries/)
 
 A religion's teaching and the reality of societies that follow it are not always the same. Seeing that gap is the first step to understanding Islam fairly.
