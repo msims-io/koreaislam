@@ -53,7 +53,7 @@ const imageFor = (rel) => {
   const lang = m[1] ? 'en' : 'ko';
   const p = m[2].replace(/\/?index\.html$/, '');
   if (p === '' ) return { lang, key: 'default' };
-  if (/^(questions|verses|you)\/[^/]+$/.test(p) || ['questions', 'verses', 'you', 'mosques'].includes(p)) return { lang, key: p };
+  if (/^(questions|verses|you)\/[^/]+$/.test(p) || ['questions', 'verses', 'you', 'mosques', 'prayer'].includes(p)) return { lang, key: p };
   return null;
 };
 

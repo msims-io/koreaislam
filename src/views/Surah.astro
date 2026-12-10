@@ -15,6 +15,7 @@ const T = en
       back: 'All verses',
       opening: 'Every chapter but one opens with these words. Here they are said before the first verse.',
       related: 'Read next',
+      prayer: 'How Muslims pray: each position and its words',
       others: 'Other chapters',
       draft: 'The Arabic is the standard Uthmani text. The pronunciation and meaning are plain-language renderings made for this site and are still being checked by a scholar. No translation can carry the full meaning of the Arabic.',
     }
@@ -23,6 +24,7 @@ const T = en
       back: '구절 모아 보기',
       opening: '꾸란의 한 장을 빼고 모든 장이 이 말로 시작해요. 첫 구절 앞에 이렇게 외워요.',
       related: '함께 읽어 보세요',
+      prayer: '기도하는 법: 동작의 뜻과 외우는 말',
       others: '다른 장 읽기',
       draft: '아랍어는 표준 우스마니 본문이에요. 읽는 법과 뜻은 이 사이트를 위해 쉬운 말로 옮긴 것이며, 학자가 검토하는 중이에요. 어떤 번역도 아랍어 원문의 뜻을 다 담을 수는 없어요.',
     };
@@ -72,11 +74,12 @@ const pron = (v: { koPron: string; translit: string }) => (en ? v.translit : v.k
 
     {s.after && <p class="after">{en ? s.after.en : s.after.ko}</p>}
 
-    {relatedQs.length > 0 && (
+    {(
       <section class="related">
         <h2>{T.related}</h2>
         <div class="rows">
           {relatedQs.map((q) => <a href={L(`/questions/${q.id}/`)}>{q.data.title}</a>)}
+          <a href={L('/prayer/')}>{T.prayer}</a>
         </div>
       </section>
     )}
