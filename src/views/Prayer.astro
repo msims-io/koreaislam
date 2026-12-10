@@ -1,0 +1,274 @@
+---
+import Base from '../layouts/Base.astro';
+import Crumbs from '../components/Crumbs.astro';
+import { WHY, BEFORE, STEPS, DAILY, WHOLE, NOTES, QUOTES, SOURCES, REVIEWED, type Figure } from '../data/salah';
+import { UI, localePath, type Lang } from '../i18n';
+import { lastModified } from '../lib/lastmod';
+import { getCollection } from 'astro:content';
+interface Props { lang?: Lang }
+const { lang = 'ko' } = Astro.props;
+const en = lang === 'en';
+const t = UI[lang];
+const L = (p: string) => localePath(lang, p);
+const T = en
+  ? {
+      title: 'How Muslims pray: each position, its meaning and its words',
+      share: 'How Muslims pray, and why',
+      desc: 'Why Muslims pray, what standing, bowing and prostrating each mean, and what is said in every position, in Arabic with pronunciation and meaning.',
+      eyebrow: 'Prayer (salah)',
+      lead: 'Standing, bowing, forehead on the ground. If you have ever watched a Muslim pray and wondered what they are doing and saying, this page walks through it step by step.',
+      why: 'Why do Muslims pray?',
+      before: 'Before the prayer',
+      steps: 'The prayer, step by step',
+      stepsSub: 'Each position, what it means, and what is said in it.',
+      jump: 'Positions',
+      meaning: 'What it means',
+      say: 'What is said',
+      closest: 'Closest to God',
+      fatiha: 'Read Al-Fatiha in full',
+      whole: 'How a whole prayer fits together',
+      prayer: 'Prayer', time: 'Time', units: "Units (rak'ah)",
+      total: 'Total',
+      know: 'Good to know',
+      next: 'Read next',
+      sources: t.q.sources,
+      draft: 'The Arabic is the wording recorded in the hadith collections listed above. The pronunciation and meanings are plain-language renderings made for this site and are still being checked by a scholar. Please tell us if you spot a mistake.',
+      links: [
+        { href: '/questions/prayer/', id: 'prayer' },
+        { href: '/questions/allahu-akbar/', id: 'allahu-akbar' },
+        { href: '/questions/allah/', id: 'allah' },
+        { href: '/questions/ramadan/', id: 'ramadan' },
+      ],
+      verses: 'Verses that touch the heart',
+      mosques: 'Find a mosque near you',
+    }
+  : {
+      title: '무슬림은 어떻게 기도하나요? 동작 하나하나의 뜻과 외우는 말',
+      share: '무슬림은 어떻게, 왜 기도하나요?',
+      desc: '무슬림은 왜 기도할까요? 서고, 허리 굽히고, 엎드려 절하는 동작마다 담긴 뜻과 그때 외우는 말을 아랍어 원문, 읽는 법, 뜻과 함께 차근차근 소개해요.',
+      eyebrow: '기도 (살라)',
+      lead: '서고, 허리를 굽히고, 이마를 땅에 대고. 무슬림이 기도하는 모습을 보면서 무엇을 하고 무슨 말을 하는지 궁금하셨다면, 이 페이지에서 순서대로 따라가 보세요.',
+      why: '무슬림은 왜 기도하나요?',
+      before: '기도하기 전에',
+      steps: '기도, 순서대로',
+      stepsSub: '동작 하나하나와 그 뜻, 그리고 그때 외우는 말.',
+      jump: '동작',
+      meaning: '담긴 뜻',
+      say: '외우는 말',
+      closest: '하나님과 가장 가까운 순간',
+      fatiha: '알 파티하 전체 읽기',
+      whole: '전체 기도는 이렇게 이어져요',
+      prayer: '기도', time: '때', units: '라크아 수',
+      total: '합계',
+      know: '알아 두면 좋은 것',
+      next: '함께 읽어 보세요',
+      sources: t.q.sources,
+      draft: '아랍어는 위 출처의 하디스 모음에 전해지는 말이에요. 읽는 법과 뜻은 이 사이트를 위해 쉬운 말로 옮긴 것이며, 학자가 검토하는 중이에요. 잘못된 부분이 보이면 알려 주세요.',
+      links: [
+        { href: '/questions/prayer/', id: 'prayer' },
+        { href: '/questions/allahu-akbar/', id: 'allahu-akbar' },
+        { href: '/questions/allah/', id: 'allah' },
+        { href: '/questions/ramadan/', id: 'ramadan' },
+      ],
+      verses: '마음에 닿는 구절',
+      mosques: '가까운 성원 찾기',
+    };
+const b = <X,>(x: { ko: X; en: X }) => (en ? x.en : x.ko);
+const qs = await getCollection(en ? 'questionsEn' : 'questions');
+const nextQs = T.links.map((l) => ({ href: l.href, q: qs.find((q) => q.id === l.id) })).filter((x) => x.q);
+const crumbs = [{ name: t.nav.prayer }];
+const source = 'src/data/salah.ts';
+const modified = lastModified(source);
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  inLanguage: lang,
+  headline: T.title,
+  description: T.desc,
+  ...(modified ? { dateModified: modified } : {}),
+  isPartOf: { '@type': 'WebSite', name: t.siteName, url: new URL(L('/'), Astro.site).href },
+  about: [{ '@type': 'Thing', name: 'Salah' }],
+};
+// Simple faceless pictograms of each position (stroke drawings, ground line at the bottom).
+const FIG: Record<Figure, { head: [number, number]; d: string }> = {
+  takbir: { head: [60, 15], d: 'M60 27V60 M60 60V90H70 M60 36 73 31 72 18 M60 36 47 31 48 18' },
+  stand: { head: [60, 15], d: 'M60 27V60 M60 60V90H70 M60 36 51 49H65' },
+  rise: { head: [60, 15], d: 'M60 27V60 M60 60V90H70 M60 36 54 60' },
+  bow: { head: [94, 58], d: 'M46 90V56H82 M46 90H56 M78 56 50 74' },
+  prostrate: { head: [92, 82], d: 'M24 90H50L42 60 80 76 M77 75 74 90H84' },
+  sit: { head: [42, 32], d: 'M42 44 40 78 68 86 M68 90H32 M42 52 60 78' },
+};
+---
+<Base title={T.title} shareTitle={T.share} description={T.desc} lang={lang} crumbs={crumbs} type="article" jsonLd={jsonLd} image={`/og/${lang}/prayer.png`} source={source}>
+  <link slot="head" rel="preconnect" href="https://fonts.googleapis.com" />
+  <link slot="head" rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link slot="head" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri&display=swap" />
+  <div class="container salah">
+    <Crumbs items={crumbs} lang={lang} />
+    <header class="head">
+      <p class="eyebrow">{T.eyebrow}</p>
+      <h1>{T.title}</h1>
+      <p class="lead">{T.lead}</p>
+    </header>
+
+    <section id="why">
+      <h2>{T.why}</h2>
+      {b(WHY).map((p) => <p>{p}</p>)}
+    </section>
+
+    <section id="before">
+      <h2>{T.before}</h2>
+      <ol class="before">
+        {b(BEFORE).map((p) => <li>{p}</li>)}
+      </ol>
+    </section>
+
+    <section id="steps">
+      <h2>{T.steps}</h2>
+      <p class="muted sub">{T.stepsSub}</p>
+      <nav class="chips" aria-label={T.jump}>
+        {STEPS.map((s, i) => <a class="chip" href={`#${s.id}`}>{i + 1}. {b(s.name)}</a>)}
+      </nav>
+      <ol class="steps">
+        {STEPS.map((s, i) => (
+          <li class:list={['step', { key: s.quote }]} id={s.id}>
+            <div class="step-head">
+              <svg class="fig" viewBox="0 0 120 100" role="img" aria-label={b(s.name)}>
+                <path d="M10 96H110" class="ground" />
+                <circle cx={FIG[s.fig].head[0]} cy={FIG[s.fig].head[1]} r="8" class="headc" />
+                <path d={FIG[s.fig].d} />
+              </svg>
+              <div>
+                <p class="step-num">{i + 1} · {b(s.term)}</p>
+                <h3>{b(s.name)}</h3>
+              </div>
+            </div>
+            <p class="does">{b(s.does)}</p>
+            <h4>{T.say}</h4>
+            {s.says.map((p) => (
+              <div class="phrase">
+                {p.when && <p class="when">{b(p.when)}</p>}
+                <p class="ar" lang="ar" dir="rtl">{p.ar}</p>
+                <p class="pron" lang={en ? undefined : 'ko'}>{en ? p.translit : p.koPron}</p>
+                <p class="mean">{en ? p.en : p.ko}</p>
+                {p.src && <p class="src muted">{b(p.src)}</p>}
+              </div>
+            ))}
+            {s.id === 'qiyam' && <p class="more"><a href={L('/verses/fatiha/')}>{T.fatiha} ›</a> <span class="muted">{s.note && b(s.note)}</span></p>}
+            <h4>{T.meaning}</h4>
+            {b(s.means).map((p) => <p>{p}</p>)}
+            {s.quote && (
+              <figure class="closest">
+                <p class="closest-label">{T.closest}</p>
+                <blockquote>“{b(s.quote.text)}”</blockquote>
+                <figcaption>{b(s.quote.ref)}</figcaption>
+              </figure>
+            )}
+            {s.note && s.id !== 'qiyam' && <p class="note">{b(s.note)}</p>}
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    <section id="whole">
+      <h2>{T.whole}</h2>
+      {b(WHOLE).slice(0, 2).map((p) => <p>{p}</p>)}
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>{T.prayer}</th><th>{T.time}</th><th class="n">{T.units}</th></tr></thead>
+          <tbody>
+            {DAILY.map((d) => <tr><td><strong>{b(d.name)}</strong></td><td>{b(d.time)}</td><td class="n">{d.rakah}</td></tr>)}
+            <tr class="total"><td colspan="2">{T.total}</td><td class="n">{DAILY.reduce((a, d) => a + d.rakah, 0)}</td></tr>
+          </tbody>
+        </table>
+      </div>
+      {b(WHOLE).slice(2).map((p) => <p>{p}</p>)}
+    </section>
+
+    {QUOTES.map((g) => (
+      <section id={g.id} class="quotes">
+        <h2>{b(g.title)}</h2>
+        <p class="muted sub">{b(g.sub)}</p>
+        <div class="qgrid">
+          {g.items.map((q) => (
+            <figure class="quote">
+              <blockquote>{en ? q.en : q.ko}</blockquote>
+              <figcaption>{b(q.by)}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <section id="notes">
+      <h2>{T.know}</h2>
+      {b(NOTES).map((p) => <p>{p}</p>)}
+    </section>
+
+    <section class="related">
+      <h2>{T.next}</h2>
+      <div class="rows">
+        {nextQs.map(({ href, q }) => <a href={L(href)}>{q!.data.title}</a>)}
+        <a href={L('/verses/fatiha/')}>{T.fatiha}</a>
+        <a href={L('/verses/')}>{T.verses}</a>
+        <a href={L('/mosques/')}>{T.mosques}</a>
+      </div>
+    </section>
+
+    <div class="sources">
+      <strong>{T.sources}</strong>
+      <ul>{SOURCES.map((s) => <li>{b(s)}</li>)}</ul>
+      <p class="small">{REVIEWED ? t.q.reviewed : T.draft} <a href={L('/ask/')}>{t.q.feedback}</a></p>
+    </div>
+  </div>
+</Base>
+<style>
+  .salah { max-width: 760px; }
+  .salah section { margin-top: 48px; scroll-margin-top: 84px; }
+  .salah section > h2 { margin: 0 0 12px; }
+  .salah p { line-height: 1.8; }
+  .head h1 { margin: 0 0 12px; }
+  .lead { font-size: 1.12rem; color: var(--text-2); }
+  .sub { margin: -6px 0 16px; font-size: 0.97rem; }
+  .before { padding-left: 1.3em; display: grid; gap: 8px; line-height: 1.75; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 20px; }
+  .chip { text-decoration: none; font-size: 0.9rem; font-weight: 600; padding: 7px 13px; border-radius: 999px; background: var(--accent-soft); color: var(--accent-strong); }
+  .steps { list-style: none; padding: 0; margin: 0; display: grid; gap: 16px; }
+  .step { background: var(--surface); border-radius: var(--radius-lg); padding: 26px 26px 22px; scroll-margin-top: 84px; }
+  .step.key { box-shadow: inset 0 0 0 2px #3182f6; }
+  .step-head { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; }
+  .fig { width: 96px; height: 80px; flex: none; background: var(--accent-soft); border-radius: 16px; fill: none; stroke: var(--accent-strong); stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+  .fig .ground { stroke-width: 2; opacity: 0.35; }
+  .fig .headc { fill: var(--accent-strong); stroke: none; }
+  .step-num { margin: 0; font-size: 0.88rem; font-weight: 700; color: var(--accent); }
+  .step h3 { margin: 2px 0 0; font-size: 1.3rem; }
+  .step h4 { margin: 22px 0 8px; font-size: 0.88rem; font-weight: 700; color: var(--muted); letter-spacing: 0; }
+  .does { margin: 0; }
+  .phrase { background: var(--bg); border-radius: 16px; padding: 18px 20px 16px; margin: 10px 0; }
+  .when { margin: 0 0 6px; font-size: 0.85rem; font-weight: 700; color: var(--accent); }
+  .ar { font-family: 'Amiri', 'Scheherazade New', 'Noto Naskh Arabic', serif; font-size: clamp(1.5rem, 5vw, 1.9rem); line-height: 2 !important; margin: 0 0 8px; text-align: right; color: var(--text); }
+  .pron { margin: 0 0 6px; color: var(--accent-strong); font-weight: 600; font-size: 1rem; line-height: 1.6 !important; }
+  .mean { margin: 0; font-size: 1.08rem; font-weight: 500; letter-spacing: -0.02em; }
+  .src { margin: 6px 0 0; font-size: 0.82rem; }
+  .more { margin: 10px 0 0; font-size: 0.95rem; }
+  .more a { font-weight: 700; }
+  .step > p { margin: 0 0 10px; }
+  .closest { margin: 18px 0 4px; padding: 24px 24px 20px; border-radius: 16px; background: #1b64da; color: #fff; }
+  .closest-label { margin: 0 0 8px; font-size: 0.85rem; font-weight: 700; opacity: 0.85; }
+  .closest blockquote { margin: 0; padding: 0; border: 0; font-size: 1.3rem; line-height: 1.65; font-weight: 600; letter-spacing: -0.02em; color: #fff; background: none; }
+  .closest figcaption { margin-top: 12px; font-size: 0.88rem; font-weight: 600; opacity: 0.9; }
+  .note { margin-top: 14px !important; padding-top: 14px; border-top: 1px solid var(--line, rgba(0,0,0,0.08)); color: var(--text-2); font-size: 0.97rem; }
+  .table-wrap { overflow-x: auto; margin: 16px 0; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border-radius: var(--radius-lg); overflow: hidden; }
+  th, td { text-align: left; padding: 12px 18px; }
+  th { font-size: 0.85rem; color: var(--muted); }
+  tbody tr { border-top: 1px solid var(--line, rgba(0,0,0,0.06)); }
+  .n { text-align: right; font-variant-numeric: tabular-nums; }
+  .total td { font-weight: 700; }
+  .qgrid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+  .quote { margin: 0; background: var(--surface); border-radius: var(--radius-lg); padding: 26px 24px 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px; }
+  .quote blockquote { margin: 0; padding: 0; border: 0; background: none; font-size: 1.14rem; line-height: 1.75; font-weight: 500; letter-spacing: -0.02em; color: var(--text); }
+  .quote figcaption { font-size: 0.86rem; font-weight: 600; color: var(--accent); }
+  .related h2 { margin-top: 0; }
+  .sources { margin-top: 48px; }
+</style>
