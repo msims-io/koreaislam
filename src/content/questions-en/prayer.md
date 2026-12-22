@@ -31,7 +31,7 @@ If you think of Buddhist prostrations, especially the full-body prostration (오
 
 > "Prayer keeps one away from shameful and evil deeds." (Qur'an 29:45)
 
-Stopping work five times a day to stand before God reminds you what matters more than money, grades or what others think. Many Korean Muslims describe prayer as "five pauses for the heart each day", and say it is a great comfort in Korea's busy, highly competitive life.
+Stopping work five times a day to stand before God reminds you what matters more than money, grades or what others think. You could call prayer "five pauses for the heart each day", and in a busy, highly competitive life it can be a real comfort.
 
 ## Friday congregational prayer
 

@@ -37,7 +37,7 @@ Imams (religious leaders) in the Turkish units introduced Islam to Koreans, whic
 
 ## Seoul Central Mosque
 
-In 1976, Seoul Central Mosque opened on a hill in Itaewon, Yongsan-gu, Seoul. Korea's first mosque, it is still the centre of the Korean Muslim community. Mosques followed in Busan, Jeonju, Gwangju (Gyeonggi) and other cities, and today there are around twenty mosques and many prayer rooms across the country.
+In 1976, Seoul Central Mosque opened on a hill in Itaewon, Yongsan-gu, Seoul. Korea's first mosque, it is still the centre of the Korean Muslim community. Mosques followed in Busan, Jeonju, Gwangju (Gyeonggi) and other cities, and today there are mosques and prayer rooms across the country.
 
 ## Muslims in Korea today
 

@@ -33,4 +33,4 @@ In Korea there has been a mosque in Itaewon since 1976, and since then mosques h
 
 ## Conversation comes first
 
-During the conflict in Daegu, pig heads were left in front of the mosque site, and the National Human Rights Commission expressed concern, judging some banners and actions to be hate speech. Muslims want to listen to their neighbours' worries while finding a way to live together through respectful conversation.
+In Daegu, the district office proposed moving the mosque to another site in July 2026, and as of December that is still being debated. Earlier in the conflict, pig heads were left in front of the mosque site, and the National Human Rights Commission expressed concern, judging some banners and actions to be hate speech. Muslims want to listen to their neighbours' worries while finding a way to live together through respectful conversation.
