@@ -52,8 +52,8 @@ export const WHY: { ko: string[]; en: string[] } = {
   ],
   en: [
     'The Muslim prayer (salah in Arabic) is, before anything else, a time to stand before the One who made you. There is no priest, no image and no go-between. One person stands directly before their Lord and speaks to Him.',
-    'In the Quran God says, "Establish prayer to remember Me" (Quran 20:14). That is the purpose of prayer: to remember God. People forget easily. Work, money, worries and what others think can swallow a whole day. So five times a day, at dawn, midday, afternoon, sunset and night, a Muslim stops and remembers who they are and to whom they will return.',
-    'Prayer is also thanks. From the breath in our lungs to our families, it is the most direct way to thank the One who gave them. And prayer changes a person. The Quran says, "Prayer keeps one away from shameful and evil deeds" (Quran 29:45). It is hard to cheat or hurt someone when you have just been standing before God.',
+    'In the Qur\'an God says, "Establish prayer to remember Me" (Qur\'an 20:14). That is the purpose of prayer: to remember God. People forget easily. Work, money, worries and what others think can swallow a whole day. So five times a day, at dawn, midday, afternoon, sunset and night, a Muslim stops and remembers who they are and to whom they will return.',
+    'Prayer is also thanks. From the breath in our lungs to our families, it is the most direct way to thank the One who gave them. And prayer changes a person. The Qur\'an says, "Prayer keeps one away from shameful and evil deeds" (Qur\'an 29:45). It is hard to cheat or hurt someone when you have just been standing before God.',
     `${P_EN[0].toUpperCase()}${P_EN.slice(1)} compared prayer to a river at your door: "If there were a river at the door of one of you and he bathed in it five times a day, would any dirt be left on him? That is what the five prayers are like. Through them God washes away wrongs." (recorded by Bukhari and Muslim)`,
     `And prayer is rest. When the time for prayer came, ${P_EN} used to say to Bilal, the man who called people to prayer, "Bilal, give us rest with it" (recorded by Abu Dawud). For many Muslims prayer is not a chore to get through. It is the place they come back to in the middle of a busy day.`,
   ],
@@ -111,7 +111,7 @@ export const STEPS: Step[] = [
     term: { ko: '끼얌', en: 'Qiyam' },
     does: {
       ko: '두 손을 앞에 모으고 서서, 시선은 이마가 닿을 자리에 둬요. 꾸란의 첫 장 알 파티하를 외우고, 이어서 꾸란의 다른 구절을 조금 더 외워요.',
-      en: 'Stand with the hands folded in front, eyes resting on the spot where the forehead will touch the ground. Recite Al-Fatiha, the first chapter of the Quran, and then a few more verses from elsewhere in the Quran.',
+      en: 'Stand with the hands folded in front, eyes resting on the spot where the forehead will touch the ground. Recite Al-Fatiha, the first chapter of the Qur\'an, and then a few more verses from elsewhere in the Qur\'an.',
     },
     means: {
       ko: [
@@ -131,7 +131,7 @@ export const STEPS: Step[] = [
         ko: '모든 찬미는 온 세상의 주님이신 하나님께 있나이다.',
         en: 'All praise belongs to God, Lord of all the worlds.',
         when: { ko: '알 파티하의 둘째 구절. 일곱 구절 전체를 외워요.', en: 'The second verse of Al-Fatiha. All seven verses are recited.' },
-        src: { ko: '꾸란 1:2', en: 'Quran 1:2' },
+        src: { ko: '꾸란 1:2', en: 'Qur\'an 1:2' },
       },
     ],
     note: {
@@ -224,8 +224,8 @@ export const STEPS: Step[] = [
       ],
       en: [
         'This is the heart of the prayer. The forehead, the part of ourselves we hold highest, is placed on the ground, the lowest place there is. And from that lowest place the worshipper says, "Glory be to my Lord, the Most High."',
-        'A Muslim goes down like this before One alone: God, the Lord of all the worlds and the true King of everything that exists (Quran 1:2, 20:114). In Islam this deepest bow is kept for God only. That makes prostration both humility and freedom. Someone who has bowed down before God does not have to bow down before money, power or what other people think.',
-        `It looks like the lowest position, yet ${P_EN} taught that it is the moment a person is nearest to God. The Quran says the same: "Prostrate, and draw near" (Quran 96:19). So this is where Muslims make their most heartfelt requests. Muslims often put it this way: "What you whisper to the ground is heard in the heavens."`,
+        'A Muslim goes down like this before One alone: God, the Lord of all the worlds and the true King of everything that exists (Qur\'an 1:2, 20:114). In Islam this deepest bow is kept for God only. That makes prostration both humility and freedom. Someone who has bowed down before God does not have to bow down before money, power or what other people think.',
+        `It looks like the lowest position, yet ${P_EN} taught that it is the moment a person is nearest to God. The Qur'an says the same: "Prostrate, and draw near" (Qur'an 96:19). So this is where Muslims make their most heartfelt requests. Muslims often put it this way: "What you whisper to the ground is heard in the heavens."`,
       ],
     },
     quote: {
@@ -295,12 +295,12 @@ export const STEPS: Step[] = [
     },
     means: {
       ko: [
-        '먼저 하나님께 인사와 찬미를 드리고, 예언자께 평화를 빌고, 나 자신과 하나님의 모든 선한 종들에게 평화를 빌어요. 혼자 기도하고 있어도, 이 말을 하는 순간 세상의 모든 선한 사람을 위해 기도하는 거예요.',
-        '그리고 이슬람의 중심이 되는 증언으로 끝나요. 하나님 외에는 섬길 분이 없다는 것, 그리고 무함마드(그분께 하나님의 평화가 깃들기를)는 그분의 종이며 사도라는 것. "종"이라는 말이 먼저 나와요. 무슬림은 예언자를 깊이 사랑하고 따르지만, 숭배하지는 않아요.',
+        '먼저 하나님께 인사와 찬미를 드리고, 예언자 무함마드(그분께 하나님의 평화가 깃들기를)께 평화를 빌고, 나 자신과 하나님의 모든 선한 종들에게 평화를 빌어요. 혼자 기도하고 있어도, 이 말을 하는 순간 세상의 모든 선한 사람을 위해 기도하는 거예요.',
+        '그리고 이슬람의 중심이 되는 증언으로 끝나요. 하나님 외에는 섬길 분이 없다는 것, 그리고 무함마드(그분께 하나님의 평화가 깃들기를)는 그분의 종이며 사도라는 것. "종"이라는 말이 먼저 나와요. 무슬림은 예언자(그분께 하나님의 평화가 깃들기를)를 깊이 사랑하고 따르지만, 숭배하지는 않아요.',
       ],
       en: [
-        'First come greetings and praise to God, then a prayer of peace for the Prophet, then peace for yourself and for all of God\'s righteous servants. Even when praying alone, at this moment you are praying for every good person on earth.',
-        'It ends with the testimony at the centre of Islam: that none is worthy of worship but God, and that Muhammad (pbuh) is His servant and messenger. The word "servant" comes first. Muslims love and follow the Prophet deeply, but they do not worship him.',
+        'First come greetings and praise to God, then a prayer of peace for the Prophet Muhammad (pbuh), then peace for yourself and for all of God\'s righteous servants. Even when praying alone, at this moment you are praying for every good person on earth.',
+        'It ends with the testimony at the centre of Islam: that none is worthy of worship but God, and that Muhammad (pbuh) is His servant and messenger. The word "servant" comes first. Muslims love and follow the Prophet (pbuh) deeply, but they do not worship him.',
       ],
     },
     says: [
@@ -396,7 +396,7 @@ export const NOTES: { ko: string[]; en: string[] } = {
 };
 
 export const SOURCES: Bi[] = [
-  { ko: '꾸란 1:2, 1:5, 2:152, 2:153, 2:163, 2:186, 6:162, 13:28, 20:14, 20:114, 29:45, 30:26, 39:29, 96:19', en: 'Quran 1:2, 1:5, 2:152, 2:153, 2:163, 2:186, 6:162, 13:28, 20:14, 20:114, 29:45, 30:26, 39:29, 96:19' },
+  { ko: '꾸란 1:2, 1:5, 2:152, 2:153, 2:163, 2:186, 6:162, 13:28, 20:14, 20:114, 29:45, 30:26, 39:29, 96:19', en: 'Qur\'an 1:2, 1:5, 2:152, 2:153, 2:163, 2:186, 6:162, 13:28, 20:14, 20:114, 29:45, 30:26, 39:29, 96:19' },
   { ko: '사히흐 무슬림 482 (엎드려 절할 때 주님과 가장 가깝다)', en: 'Sahih Muslim 482 (closest to the Lord in prostration)' },
   { ko: '사히흐 부카리 528, 사히흐 무슬림 667 (다섯 번의 기도와 강의 비유)', en: 'Sahih al-Bukhari 528, Sahih Muslim 667 (the five prayers and the river)' },
   { ko: '사히흐 무슬림 395 (알 파티하는 하나님과 종의 대화)', en: 'Sahih Muslim 395 (Al-Fatiha as a conversation between God and the servant)' },
@@ -421,17 +421,17 @@ export const QUOTES: { id: string; title: Bi; sub: Bi; items: { ko: string; en: 
   {
     id: 'peace',
     title: { ko: '기도가 주는 평안', en: 'The peace of prayer' },
-    sub: { ko: '꾸란과 예언자의 말씀이 전하는 기도의 고요함', en: 'What the Quran and the Prophet say about the stillness prayer brings' },
+    sub: { ko: '꾸란과 예언자 무함마드(그분께 하나님의 평화가 깃들기를)의 말씀이 전하는 기도의 고요함', en: 'What the Qur\'an and the Prophet Muhammad (pbuh) say about the stillness prayer brings' },
     items: [
       {
         ko: '진실로 하나님을 기억할 때 마음은 평안을 얻노라.',
         en: 'Surely it is in the remembrance of God that hearts find rest.',
-        by: { ko: '꾸란 13:28', en: 'Quran 13:28' },
+        by: { ko: '꾸란 13:28', en: 'Qur\'an 13:28' },
       },
       {
         ko: '그러니 나를 기억하라. 나도 너희를 기억하리라.',
         en: 'So remember Me, and I will remember you.',
-        by: { ko: '꾸란 2:152', en: 'Quran 2:152' },
+        by: { ko: '꾸란 2:152', en: 'Qur\'an 2:152' },
       },
       {
         ko: '내 눈의 기쁨은 기도 안에 있습니다.',
@@ -441,12 +441,12 @@ export const QUOTES: { id: string; title: Bi; sub: Bi; items: { ko: string; en: 
       {
         ko: '나의 종들이 나에 대해 그대에게 묻거든, 나는 가까이 있노라. 나를 부르는 이가 나를 부를 때 나는 그 부름에 답하노라.',
         en: 'When My servants ask you about Me, I am near. I answer the call of the one who calls, whenever he calls on Me.',
-        by: { ko: '꾸란 2:186', en: 'Quran 2:186' },
+        by: { ko: '꾸란 2:186', en: 'Qur\'an 2:186' },
       },
       {
         ko: '믿는 이들이여, 인내와 기도로 도움을 구하라. 진실로 하나님께서는 인내하는 이들과 함께 계시노라.',
         en: 'You who believe, seek help through patience and prayer. Surely God is with those who are patient.',
-        by: { ko: '꾸란 2:153', en: 'Quran 2:153' },
+        by: { ko: '꾸란 2:153', en: 'Qur\'an 2:153' },
       },
       {
         ko: '내 종이 나에게 한 뼘 다가오면 나는 그에게 한 팔 길이만큼 다가가고, 그가 나에게 걸어오면 나는 그에게 달려가노라.',
@@ -466,32 +466,32 @@ export const QUOTES: { id: string; title: Bi; sub: Bi; items: { ko: string; en: 
       {
         ko: '저희는 오직 당신만을 섬기며, 오직 당신께만 도움을 구하나이다.',
         en: 'You alone we worship, and You alone we ask for help.',
-        by: { ko: '꾸란 1:5 · 기도할 때마다 서서 외우는 구절', en: 'Quran 1:5 · recited standing in every prayer' },
+        by: { ko: '꾸란 1:5 · 기도할 때마다 서서 외우는 구절', en: 'Qur\'an 1:5 · recited standing in every prayer' },
       },
       {
         ko: '말하라. 나의 기도와 나의 헌신, 나의 삶과 나의 죽음은 모두 온 세상의 주님이신 하나님을 위한 것이라.',
         en: 'Say: my prayer and my devotion, my living and my dying, are all for God, Lord of all the worlds.',
-        by: { ko: '꾸란 6:162', en: 'Quran 6:162' },
+        by: { ko: '꾸란 6:162', en: 'Qur\'an 6:162' },
       },
       {
         ko: '하나님께서 비유를 드시노라. 서로 다투는 여러 주인에게 매인 사람과 오직 한 주인에게만 속한 사람, 이 둘이 같겠느냐?',
         en: 'God puts forward an example: a man who belongs to several masters at odds with one another, and a man who belongs wholly to one. Are the two alike?',
-        by: { ko: '꾸란 39:29', en: 'Quran 39:29' },
+        by: { ko: '꾸란 39:29', en: 'Qur\'an 39:29' },
       },
       {
         ko: '너희의 하나님은 한 분 하나님이시라. 그분 외에 신은 없으니, 가장 자비로우시고 한없이 자애로우신 분이시라.',
         en: 'Your God is one God. There is no god but Him, the Most Merciful, the Most Compassionate.',
-        by: { ko: '꾸란 2:163', en: 'Quran 2:163' },
+        by: { ko: '꾸란 2:163', en: 'Qur\'an 2:163' },
       },
       {
         ko: '진실로 내가 하나님이라. 나 외에 신은 없으니 나를 섬기고, 나를 기억하기 위해 기도를 바로 세워라.',
         en: 'Truly I am God. There is no god but Me, so worship Me and establish prayer to remember Me.',
-        by: { ko: '꾸란 20:14', en: 'Quran 20:14' },
+        by: { ko: '꾸란 20:14', en: 'Qur\'an 20:14' },
       },
       {
         ko: '하늘과 땅에 있는 모든 것이 그분께 속하며, 모든 것이 그분께 순종하노라.',
         en: 'Everything in the heavens and the earth belongs to Him. All things obey Him.',
-        by: { ko: '꾸란 30:26', en: 'Quran 30:26' },
+        by: { ko: '꾸란 30:26', en: 'Qur\'an 30:26' },
       },
     ],
   },
