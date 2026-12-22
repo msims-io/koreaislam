@@ -5,7 +5,7 @@ category: life
 order: 2
 featured: true
 keywords: [라마단 이유, 라마단 뜻, 라마단 기간, 무슬림 단식, 이프타르]
-related: [prayer, halal, what-is-islam]
+related: [zakat, prayer, halal]
 sources:
   - 꾸란 2:183-185
 ---
