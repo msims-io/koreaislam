@@ -18,7 +18,7 @@ When you see a woman wearing a hijab, you might wonder whether she is being made
 
 ## Why wear it?
 
-The Qur'an first tells **men** to "lower their gaze and be modest" (24:30), then tells women too to dress modestly (24:31). From this teaching, most Islamic scholars hold that covering the hair is a religious duty for adult women. In practice, some women cover and some don't. For Muslim women, the hijab means:
+The Qur'an first tells **men** to "lower their gaze and be modest" (24:30), then tells women too to dress modestly (24:31, 33:59). From this teaching, most Islamic scholars hold that covering the hair is a religious duty for adult women. In practice, some women cover and some don't. For Muslim women, the hijab means:
 
 - **An expression of faith**: a personal decision to follow God's teaching.
 - **"Treat me as a person, not by my looks"**: wanting to be judged by thoughts and character rather than appearance.

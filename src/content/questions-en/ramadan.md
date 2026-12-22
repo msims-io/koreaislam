@@ -23,7 +23,7 @@ Islam uses a lunar calendar, so Ramadan moves about 11 days earlier each year in
 - At sunset they break the fast with dates and water, and share an evening meal called *iftar*.
 - At night, many gather at the mosque to read the Qur'an and pray.
 
-Children, the elderly, the sick, pregnant women and travellers, among others, don't have to fast (2:184-185). It's not meant to be done at the cost of one's health.
+Children, the elderly, the sick, pregnant women and travellers, among others, don't have to fast (2:184-185). If the reason is temporary, such as travel or illness, they make up the missed days later; those who can never fast feed someone in need instead. It's not meant to be done at the cost of one's health.
 
 ## Why do it?
 

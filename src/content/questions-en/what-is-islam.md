@@ -38,7 +38,7 @@ Many people first come across Islam in the news, so they think of it as a strang
 
 Muslims don't see Islam as a new religion that Muhammad (pbuh) invented. They believe it is the last renewal of the same message that Abraham, Moses and Jesus brought: serve the one God and live a good life. As the Qur'an says:
 
-> "We believe in God and in what was sent down to us, and what was sent down to Abraham, Ishmael, Isaac, Jacob and their descendants, and what was given to Moses and Jesus. We make no distinction between any of them." (Qur'an 2:136)
+> "We believe in God and in what was sent down to us, and what was sent down to Abraham, Ishmael, Isaac, Jacob and their descendants, and what was given to Moses and Jesus, and what was given to the prophets from their Lord. We make no distinction between any of them." (Qur'an 2:136)
 
 ## Who are Muslims?
 

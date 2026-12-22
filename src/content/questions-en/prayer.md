@@ -23,7 +23,7 @@ Prayer times follow the position of the sun, so they shift a little with the sea
 
 ## How do Muslims pray?
 
-Before praying, they wash their hands, mouth, face, arms and feet with water (*wudu*). Then, facing the Kaaba in Mecca, they stand, bow from the waist and prostrate with the forehead on the ground, repeating these movements while reciting verses of the Qur'an. Putting the forehead on the ground (*sujud*) is the moment of greatest humility before God.
+Before praying, they wash their hands, mouth, face, arms and feet with water (*wudu*). Then, facing the Kaaba in Mecca (2:144), they stand, bow from the waist and prostrate with the forehead on the ground, repeating these movements while reciting verses of the Qur'an. Putting the forehead on the ground (*sujud*) is the moment of greatest humility before God.
 
 If you think of Buddhist prostrations, especially the full-body prostration (오체투지), you'll notice the resemblance.
 

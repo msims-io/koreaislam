@@ -17,7 +17,7 @@ npm run dev      # http://localhost:4321
 npm run build    # outputs dist/
 ```
 
-Set `SITE_URL` (e.g. `SITE_URL=https://example.kr npm run build`) once a domain is chosen so canonical URLs and the sitemap are correct.
+For a local build with correct canonical URLs and sitemap: `SITE_URL=https://islamiyagi.com npm run build`. Deploys set it automatically.
 
 ## Adding a question
 
@@ -62,7 +62,7 @@ tags with a 1200x630 image, breadcrumbs (visible and as structured data), and `n
 - **Search Console / Naver / Bing**: put each site's verification code in `verify` in `src/config.ts`, then submit
   `https://islamiyagi.com/sitemap.xml` (and `rss.xml` on Naver). Put the Instagram profile link in `instagram` there too.
 
-## Before launch
+## Open checks (the site is live)
 
 - [ ] Native Korean editor pass on all copy (drafted by Claude)
 - [ ] Scholar review of every question page, then set `reviewed: true`
@@ -73,7 +73,8 @@ tags with a 1200x630 image, breadcrumbs (visible and as structured data), and `n
 - [ ] Verses page: scholar check of every rendering and reference in `src/data/verses.ts`; consider adding verified Arabic text
 - [ ] Fact check of the Ayla section on the Islam-in-Korea page
 - [x] Name and domain chosen: 이슬람 이야기, islamiyagi.com
-- [ ] Register with Naver Search Advisor and Google Search Console; confirm "Enforce HTTPS" is ticked in GitHub Pages settings
+- [x] Registered with Naver Search Advisor and Google Search Console
+- [ ] Confirm "Enforce HTTPS" is ticked in GitHub Pages settings
 
 ## Honorific for the Prophet Muhammad
 

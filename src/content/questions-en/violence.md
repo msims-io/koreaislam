@@ -35,7 +35,7 @@ Groups such as ISIS and al-Qaeda borrow the name of religion to pursue political
 
 And the people most often killed by these groups are Muslims. The two countries hit hardest in the 2026 Global Terrorism Index, Pakistan and Burkina Faso, both have Muslim majorities.
 
-## Muslims in Korea
+## Muslims living in Korea
 
 Muslims living in Korea are ordinary neighbours who keep Korean law, go to work, study and raise families. Just as one person's crime doesn't represent their whole religion, extremists do not represent around 2 billion Muslims.
 

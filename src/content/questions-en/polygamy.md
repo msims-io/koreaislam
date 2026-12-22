@@ -14,11 +14,11 @@ sources:
 
 ## What does the Qur'an say?
 
-> "...marry women of your choice, two, three or four. But if you fear you will not be able to treat them justly, then only one." (Qur'an 4:3)
+> "...marry women of your choice, two, three or four. But if you fear you will not be able to treat them justly, then only one..." (Qur'an 4:3)
 
 This verse came at a time when war had killed many men and left many orphans and widows. It was a permission meant to care for unprotected women and children, not a command to satisfy men's desires. Elsewhere the Qur'an adds:
 
-> "You will never be able to treat your wives with equal justice, however much you may wish to." (Qur'an 4:129)
+> "You will never be able to treat your wives with equal justice, however much you may wish to..." (Qur'an 4:129)
 
 So many Islamic scholars explain that one wife is the norm, and more than one a very exceptional case.
 
