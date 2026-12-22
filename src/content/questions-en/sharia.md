@@ -26,11 +26,11 @@ The punishments that appear in the news are a very small part of sharia, and eve
 
 > "O you who believe, fulfil your contracts." (Qur'an 5:1)
 
-Islamic scholars see a Muslim's living in another country as a promise to keep that country's laws. So for Muslims, obeying Korean law is also a religious duty. Korean Muslims pay taxes, do military service and marry under Korean law as Korean citizens.
+Islamic scholars see a Muslim's living in another country as a promise to keep that country's laws, and the Qur'an says to keep promises (17:34). So for Muslims, obeying Korean law is also a religious duty. Korean Muslims pay taxes, do military service and marry under Korean law as Korean citizens.
 
 ## Compulsion is not Islam's way
 
 > "There is no compulsion in religion." (Qur'an 2:256)
 > "To you your religion, and to me mine." (Qur'an 109:6)
 
-Muslims make up less than 0.5% of Korea's population, and most are foreigners who have come to work or study. What Korean Muslims want is not to change Korean society, but to be accepted as good neighbours and keep their faith quietly.
+Muslims make up less than 0.5% of Korea's population, and most are foreigners who have come to work or study. Islam teaches Muslims to keep the law of the country they live in and to be good to their neighbours.

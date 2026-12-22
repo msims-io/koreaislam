@@ -50,7 +50,7 @@ export const SURAHS: Surah[] = [
     meaning: { ko: '여는 장', en: 'The Opening' },
     card: {
       ko: '꾸란의 첫 장. 무슬림은 하루 다섯 번의 기도 때마다 이 일곱 구절을 외워요.',
-      en: 'The first chapter of the Quran. Muslims recite these seven verses in every one of their five daily prayers.',
+      en: 'The first chapter of the Qur\'an. Muslims recite these seven verses in every one of their five daily prayers.',
     },
     intro: {
       ko: [
@@ -59,7 +59,7 @@ export const SURAHS: Surah[] = [
         '내용은 하나님을 찬미하는 말로 시작해서, "저희를 곧은 길로 이끌어 주소서"라는 기도로 끝나요. 그래서 "꾸란의 어머니"라고도 불려요.',
       ],
       en: [
-        'Al-Fatiha is the opening chapter of the Quran. It is only seven verses long, and almost every Muslim knows it by heart in Arabic.',
+        'Al-Fatiha is the opening chapter of the Qur\'an. It is only seven verses long, and almost every Muslim knows it by heart in Arabic.',
         `Muslims recite it in every unit (rak'ah) of every prayer, which means at least seventeen times a day in the five daily prayers alone. The Prophet Muhammad (pbuh) said, "There is no prayer for the one who does not recite the Opening of the Book" (recorded by Bukhari and Muslim).`,
         'It begins with praise of God and ends with a request: "Guide us on the straight path." For this reason it is also called "the Mother of the Book."',
       ],
@@ -133,9 +133,9 @@ export const SURAHS: Surah[] = [
         `${P_KO}께서는 이 장이 "꾸란의 삼분의 일과 같다"고 말씀하셨어요(부카리 전승). 그래서 많은 무슬림이 기도할 때, 그리고 잠들기 전에 자주 외워요.`,
       ],
       en: [
-        'Al-Ikhlas is the 112th chapter of the Quran, and it is only four verses long. Because it is so short, it is one of the first chapters children learn after Al-Fatiha.',
+        'Al-Ikhlas is the 112th chapter of the Qur\'an, and it is only four verses long. Because it is so short, it is one of the first chapters children learn after Al-Fatiha.',
         'These four verses hold the heart of how Islam understands God: God is One, depends on no one, neither gives birth nor was born, and nothing is like Him.',
-        `The Prophet Muhammad (pbuh) said that this chapter "is equal to a third of the Quran" (recorded by Bukhari). Many Muslims recite it often, in prayer and before going to sleep.`,
+        `The Prophet Muhammad (pbuh) said that this chapter "is equal to a third of the Qur'an" (recorded by Bukhari). Many Muslims recite it often, in prayer and before going to sleep.`,
       ],
     },
     related: [{ id: 'allah', ko: '알라는 누구인가요? 다른 신인가요?', en: 'Who is Allah? Is he a different god?' }],

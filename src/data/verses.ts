@@ -19,10 +19,10 @@ export interface Verse {
 export const THEMES: Record<VerseTheme, { ko: string; en: string; koSub: string; enSub: string }> = {
   near: { ko: '가까이 계신 분', en: 'A God who is near', koSub: '멀리 있는 신이 아니라, 부르면 들으시는 분', enSub: 'Not a distant God, but one who hears when called' },
   comfort: { ko: '힘든 날의 위로', en: 'Comfort on hard days', koSub: '지치고 막막할 때 무슬림들이 떠올리는 구절', enSub: 'Verses Muslims turn to when they are tired or lost' },
-  mercy: { ko: '자비와 용서', en: 'Mercy and forgiveness', koSub: '꾸란의 거의 모든 장은 자비로 시작해요', enSub: 'Almost every chapter of the Quran opens with mercy' },
+  mercy: { ko: '자비와 용서', en: 'Mercy and forgiveness', koSub: '꾸란의 거의 모든 장은 자비로 시작해요', enSub: 'Almost every chapter of the Qur\'an opens with mercy' },
   purpose: { ko: '삶의 목적', en: 'The purpose of life', koSub: '우리는 왜 여기에 있을까요', enSub: 'Why are we here?' },
   family: { ko: '가족', en: 'Family', koSub: '서로에게 평온이 되어 주는 사람들', enSub: 'People who are a place of rest for one another' },
-  parents: { ko: '부모님을 대하는 마음', en: 'Treating your parents', koSub: '꾸란은 부모에 대한 효를 하나님을 섬기는 일 바로 다음에 말해요', enSub: 'The Quran places kindness to parents right after the worship of God' },
+  parents: { ko: '부모님을 대하는 마음', en: 'Treating your parents', koSub: '꾸란은 부모에 대한 효를 하나님을 섬기는 일 바로 다음에 말해요', enSub: 'The Qur\'an places kindness to parents right after the worship of God' },
   neighbours: { ko: '이웃을 대하는 마음', en: 'Treating your neighbours', koSub: '가까운 이웃, 먼 이웃 모두에게', enSub: 'For the neighbour who is near and the neighbour who is far' },
   animals: { ko: '동물을 대하는 마음', en: 'Treating animals', koSub: '동물도 하나님이 지으신 공동체예요', enSub: 'Animals, too, are communities made by God' },
   peace: { ko: '평화', en: 'Peace', koSub: '무슬림의 인사말은 "평화가 당신에게"예요', enSub: 'The Muslim greeting means "peace be upon you"' },

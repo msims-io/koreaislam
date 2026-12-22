@@ -7,7 +7,7 @@ featured: true
 keywords: [islam women rights, islam discrimination against women, muslim women, gender equality islam]
 related: [hijab, muslim-countries, polygamy, sharia]
 sources:
-  - "Qur'an 4:1, 4:7, 33:35, 49:13"
+  - "Qur'an 4:1, 4:7, 4:11, 4:34, 33:35, 49:13"
   - Sahih al-Bukhari (a woman's consent in marriage), Sunan Ibn Majah (duty to seek knowledge), Jami' at-Tirmidhi (the best of you to their wives)
 ---
 
@@ -22,7 +22,7 @@ The Qur'an says men and women come from the same origin, and are rewarded equall
 ## Rights recognised in the 7th century
 
 - **Property**: a woman owns and manages her own property. It does not become her husband's when she marries.
-- **Inheritance**: women inherit from their parents and husbands (4:7).
+- **Inheritance**: women inherit from their parents and husbands (4:7). The shares depend on the relationship and are not always equal: a daughter, for example, receives half of a son's share (4:11). Scholars traditionally explain this by men's duty to support the family (4:34), while a woman's wealth is entirely her own.
 - **Consent to marriage**: the Prophet Muhammad (pbuh) taught that a woman must not be married off without her consent.
 - **Education**: the teaching "seeking knowledge is a duty for every Muslim" applies to men and women alike.
 

@@ -66,6 +66,12 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
               <p>{q.data.answer}</p>
             </div>
             <Content />
+            {q.data.faq.length > 0 && (
+              <>
+                <h2>{lang === 'en' ? 'Quick questions' : '자주 묻는 질문'}</h2>
+                {q.data.faq.map((f: { q: string; a: string }) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
+              </>
+            )}
             {q.data.sources.length > 0 && (
               <div class="sources">
                 <strong>{t.q.sources}</strong>
@@ -132,6 +138,16 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
       shown += n;
     });
     empty.hidden = shown > 0;
+    return terms;
+  };
+  // Keep the answer beside the list in step with the search: when the open answer is filtered out,
+  // open the best match (a title match first, then the first question left in the list).
+  const showMatch = (terms: string[]) => {
+    if (!wide.matches || !terms.length) return;
+    const left = [...document.querySelectorAll<HTMLElement>('.qlist li:not([hidden]) a')];
+    if (!left.length || left.some((a) => a.getAttribute('aria-current') === 'true')) return;
+    const best = left.find((a) => terms.every((t) => a.textContent!.toLowerCase().includes(t))) ?? left[0];
+    if (show(best.dataset.q!, false)) pane.scrollTop = 0;
   };
   const wide = window.matchMedia('(min-width: 960px)');
   const pane = document.getElementById('pane')!;
@@ -157,9 +173,11 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
     if (m && show(m[1], true)) e.preventDefault();
   });
   const first = document.querySelector<HTMLElement>('.qlist a')?.dataset.q;
-  if (!show(decodeURIComponent(location.hash.slice(1)), false) && first) show(first, false);
+  const linked = show(decodeURIComponent(location.hash.slice(1)), false);
+  if (!linked && first) show(first, false);
   const initial = new URLSearchParams(location.search).get('q');
   if (initial) input.value = initial;
-  input.addEventListener('input', run);
-  run();
+  input.addEventListener('input', () => showMatch(run()));
+  const terms = run();
+  if (!linked) showMatch(terms);
 </script>

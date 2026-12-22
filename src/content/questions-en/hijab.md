@@ -1,6 +1,6 @@
 ---
 title: "Why do Muslim women wear the hijab? Are they forced to?"
-answer: "Many Muslim women choose to wear the hijab as an expression of faith in God and of modesty. The Qur'an teaches modest dress to both men and women, and also says \"there is no compulsion in religion.\" Where some countries enforce it by law, that is a political matter, and many Muslims oppose it."
+answer: "Most Islamic scholars regard the hijab as a religious duty, and many Muslim women choose to wear it as an expression of faith in God and of modesty. The Qur'an teaches modest dress to both men and women, and also says \"there is no compulsion in religion.\" Where some countries enforce it by law, that is a political matter, and many Muslims oppose it."
 category: women
 order: 1
 featured: true
@@ -14,11 +14,11 @@ When you see a woman wearing a hijab, you might wonder whether she is being made
 
 ## What is the hijab?
 
-*Hijab* means "covering" in Arabic. It usually refers to a scarf covering the hair and neck. The niqab, which covers the face, and the burqa, which covers the whole body, are local customs in some regions; most Muslim women around the world either wear a hijab that leaves the face visible, or don't cover at all.
+*Hijab* means "covering" in Arabic. It usually refers to a scarf covering the hair and neck. Some scholars see the niqab, which covers the face, as a religious practice, though many do not consider it required. The burqa, which covers the whole body, is a regional form of dress. Most Muslim women around the world either wear a hijab that leaves the face visible, or don't cover at all.
 
 ## Why wear it?
 
-The Qur'an first tells **men** to "lower their gaze and be modest" (24:30), then tells women too to dress modestly (24:31). For Muslim women, the hijab means:
+The Qur'an first tells **men** to "lower their gaze and be modest" (24:30), then tells women too to dress modestly (24:31, 33:59). From this teaching, most Islamic scholars hold that covering the hair is a religious duty for adult women. In practice, some women cover and some don't. For Muslim women, the hijab means:
 
 - **An expression of faith**: a personal decision to follow God's teaching.
 - **"Treat me as a person, not by my looks"**: wanting to be judged by thoughts and character rather than appearance.
@@ -34,4 +34,4 @@ There is a difference worth being honest about. A nun's habit belongs to women w
 
 The Qur'an says, "There is no compulsion in religion" (2:256). Many Muslims believe a hijab worn under force has no religious meaning. When a country forces women to wear it by law, that is a political choice by its government, and many voices within that country, and among Muslims worldwide, oppose it.
 
-Among Muslim women living in Korea, some wear the hijab and some don't. It is each person's choice. The same is true in countries like Türkiye, Malaysia and Indonesia: see [What are Muslim countries like today?](/en/questions/muslim-countries/)
+Among Muslim women living in Korea, some wear the hijab and some don't. The same is true in countries like Türkiye, Malaysia and Indonesia: see [What are Muslim countries like today?](/en/questions/muslim-countries/)

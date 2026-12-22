@@ -3,7 +3,15 @@ import { localePath, type Lang } from '../i18n';
 interface Props { id: string; title: string; answer: string; lang?: Lang }
 const { id, title, answer, lang = 'ko' } = Astro.props;
 const max = lang === 'en' ? 150 : 80;
-const short = answer.length > max ? answer.slice(0, max - 2).trimEnd() + '…' : answer;
+// Never cut inside brackets or just before them, so the blessing after the Prophet's name stays whole.
+const cutAt = () => {
+  const cut = max - 2;
+  for (const m of answer.matchAll(/\S*\s?\([^)]*\)/g)) {
+    if (m.index < cut && m.index + m[0].length > cut) return m.index + m[0].length;
+  }
+  return cut;
+};
+const short = answer.length > max ? answer.slice(0, cutAt()).trimEnd() + '…' : answer;
 ---
 <a class="card card-link" href={localePath(lang, `/questions/${id}/`)}>
   <h3>{title}</h3>

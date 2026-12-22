@@ -26,4 +26,4 @@ It's similar to a Christian saying "Hallelujah" or "Lord!", or a Buddhist saying
 
 ## When terrorists shout it
 
-Using a holy phrase for a crime insults the phrase and the 1.9 billion people who cherish it. Muslims are deeply saddened that it has become a symbol of terror. Sharing its real meaning is one of the reasons this site exists.
+Using a holy phrase for a crime insults the phrase and the roughly 2 billion people who cherish it. Muslims are deeply saddened that it has become a symbol of terror. Sharing its real meaning is one of the reasons this site exists.

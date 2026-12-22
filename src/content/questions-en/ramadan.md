@@ -1,6 +1,6 @@
 ---
 title: "What is Ramadan, and why do Muslims fast?"
-answer: "Ramadan is the ninth month of the Islamic calendar. For that month, Muslims don't eat or drink from around dawn until sunset. It is a month of practice: emptying the body to draw closer to God, feeling the hunger of neighbours in need, and breaking bad habits."
+answer: "Ramadan is the ninth month of the Islamic calendar. For that month, Muslims don't eat or drink from dawn until sunset. It is a month of practice: emptying the body to draw closer to God, feeling the hunger of neighbours in need, and breaking bad habits."
 category: life
 order: 2
 featured: true
@@ -10,7 +10,7 @@ sources:
   - "Qur'an 2:183-185"
 ---
 
-"You go hungry for a whole month?" Many people are surprised when they hear about Ramadan. In fact, Muslims don't fast all month long: they fast only during the day, and after sunset they eat with family and neighbours.
+"You go hungry for a whole month?" Many people are surprised when they hear about Ramadan. In fact, Muslims don't fast all month long: they fast only from dawn to sunset, and then they eat with family and neighbours.
 
 ## When is it?
 
@@ -18,12 +18,12 @@ Islam uses a lunar calendar, so Ramadan moves about 11 days earlier each year in
 
 ## How is it done?
 
-- Before dawn, people eat a light meal called *suhur*.
-- While the sun is up, they abstain from food, water and smoking. They also take extra care to avoid anger, gossip and lies.
+- Before dawn breaks, people eat a light meal called *suhur*.
+- From dawn, when the time for the Fajr prayer begins, until sunset, they abstain from food, water and smoking. They also take extra care to avoid anger, gossip and lies.
 - At sunset they break the fast with dates and water, and share an evening meal called *iftar*.
 - At night, many gather at the mosque to read the Qur'an and pray.
 
-Children, the elderly, the sick, pregnant women and travellers, among others, don't have to fast (2:184-185). It's not meant to be done at the cost of one's health.
+Children, the elderly, the sick, pregnant women and travellers, among others, don't have to fast (2:184-185). If the reason is temporary, such as travel or illness, they make up the missed days later; those who can never fast feed someone in need instead. It's not meant to be done at the cost of one's health.
 
 ## Why do it?
 

@@ -1,6 +1,6 @@
 ---
 title: "What kind of religion is Islam?"
-answer: "Islam means finding peace by entrusting yourself to the one God. Muslims believe in prophets such as Abraham, Moses and Jesus, and follow the Qur'an, revealed through the last prophet, Muhammad (pbuh). About 1.9 billion people, one in four people worldwide, are Muslim."
+answer: "Islam means finding peace by entrusting yourself to the one God. Muslims believe in prophets such as Abraham, Moses and Jesus, and follow the Qur'an, revealed through the last prophet, Muhammad (pbuh). About 2 billion people, one in four people worldwide, are Muslim."
 category: basics
 order: 1
 featured: true
@@ -8,7 +8,7 @@ keywords: [what is islam, muslim meaning, islam meaning, islamic beliefs]
 related: [muhammad, quran, allah]
 sources:
   - "Qur'an 112 (al-Ikhlas), 2:136"
-  - Pew Research Center, The Changing Global Religious Landscape (2017)
+  - Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)
 ---
 
 Many people first come across Islam in the news, so they think of it as a strange religion from a faraway country, or even a frightening one. That reaction is natural. This page explains calmly, starting from the basics, what Muslims actually believe.
@@ -31,14 +31,14 @@ Many people first come across Islam in the news, so they think of it as a strang
 - **Declaration of faith** (shahada): "There is no god but God, and Muhammad is the messenger of God."
 - **Prayer five times a day** (salah)
 - **Giving** (zakat): each year, a portion of one's wealth (usually 2.5%) goes to people in need.
-- **Fasting in Ramadan** (sawm): for one month, no food or drink while the sun is up.
+- **Fasting in Ramadan** (sawm): for one month, no food or drink from dawn until sunset.
 - **Pilgrimage** (hajj): those who can afford it go to Mecca once in their lifetime.
 
 ## Not a new religion, but the same message continued
 
 Muslims don't see Islam as a new religion that Muhammad (pbuh) invented. They believe it is the last renewal of the same message that Abraham, Moses and Jesus brought: serve the one God and live a good life. As the Qur'an says:
 
-> "We believe in God and in what was sent down to us, and what was sent down to Abraham, Ishmael, Isaac, Jacob and their descendants, and what was given to Moses and Jesus. We make no distinction between any of them." (Qur'an 2:136)
+> "We believe in God and in what was sent down to us, and what was sent down to Abraham, Ishmael, Isaac, Jacob and their descendants, and what was given to Moses and Jesus, and what was given to the prophets from their Lord. We make no distinction between any of them." (Qur'an 2:136)
 
 ## Who are Muslims?
 

@@ -27,7 +27,7 @@ sources:
   - "X (Twitter) #KpopTwitter data, 2020-2021 (Indonesia first in the world)"
   - "The Star (Malaysia), Korean tourist arrivals to Malaysia in 2024"
   - "Al Jazeera, \"Turkey lifts decades-old ban on headscarves\" (2013)"
-  - "South Korean Ministry of Foreign Affairs figures for Koryo-saram in Uzbekistan and Kazakhstan (2013)"
+  - "Korea Overseas Koreans Agency, 2025 figures for ethnic Koreans in Uzbekistan and Kazakhstan (as of end of 2024)"
 ---
 
 When people in Korea hear "Muslim country", many picture desert, war, and women covered from head to toe and kept at home. When the news covers Muslim countries, it tends to be about conflict or about countries that restrict women. But Muslims make up about a quarter of the world's population, around 50 countries have a Muslim majority, and those countries are as different from each other as Korea, Japan and the Philippines.
@@ -38,7 +38,7 @@ Here are some of them, as they are today, starting with the one closest to Korea
 
 Of all Muslim-majority countries, none is closer to Korea than Türkiye, the country long known in English as Turkey. Turks and Koreans call each other "brother countries" (형제의 나라, *kardeş ülke*), and the bond was made in blood.
 
-**The Korean War.** Türkiye sent about 15,000 soldiers to defend Korea, one of the largest contingents in the UN forces, and 721 of them lost their lives. In November 1950, at Kunu-ri, the Turkish Brigade was surrounded by Chinese forces and fought for days, holding them back so that other UN units were not cut off. Many Turkish soldiers are buried at the UN Memorial Cemetery in Busan. During the war the Turkish soldiers also ran a school for orphans in Suwon, and one of them, Sergeant Süleyman, raised a lost Korean girl he named Ayla. Their story became the film *Ayla* (2017). [Read the story of Ayla](/en/questions/islam-in-korea/)
+**The Korean War.** Türkiye sent about 15,000 soldiers to defend Korea, one of the largest contingents in the UN forces, and 721 of them lost their lives, according to Korea's veterans ministry. In November 1950, at Kunu-ri, the Turkish Brigade was surrounded by Chinese forces and fought for days, holding them back so that other UN units were not cut off. Many Turkish soldiers are buried at the UN Memorial Cemetery in Busan. During the war the Turkish soldiers also ran a school for orphans in Suwon, and one of them, Sergeant Süleyman, raised a lost Korean girl he named Ayla. Their story became the film *Ayla* (2017). [Read the story of Ayla](/en/questions/islam-in-korea/)
 
 **Islam in Korea began with them.** Imams serving with the Turkish units introduced Islam to Koreans, and the Korean Muslim community that started in 1955 grew from there.
 
@@ -91,7 +91,7 @@ The Barakah nuclear power plant, the Arab world's first, was built in partnershi
 
 ### Uzbekistan and Kazakhstan: home to Korean communities
 
-In 1937 the Soviet Union forcibly moved about 172,000 Koreans to Central Asia. Many of these families, known as Koryo-saram, still remember how local Kazakh and Uzbek families helped them through the first hard winters. According to Korean government figures, about 170,000 Koryo-saram live in Uzbekistan and about 100,000 in Kazakhstan, and many people from both countries now live and work in Korea.
+In 1937 the Soviet Union forcibly moved about 172,000 Koreans to Central Asia. Many of these families, known as Koryo-saram, still remember how local Kazakh and Uzbek families helped them through the first hard winters. According to Korean government figures for the end of 2024, about 175,000 Koryo-saram live in Uzbekistan and about 123,000 in Kazakhstan, and many people from both countries now live and work in Korea.
 
 ## Honestly, there is still work to do
 

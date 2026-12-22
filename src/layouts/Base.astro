@@ -76,9 +76,9 @@ const nav = [
     <meta name="description" content={description} />
     {noindex && <meta name="robots" content="noindex" />}
     {!noindex && <link rel="canonical" href={canonical} />}
-    <link rel="alternate" hreflang="ko" href={alt(koPath)} />
-    <link rel="alternate" hreflang="en" href={alt(enPath)} />
-    <link rel="alternate" hreflang="x-default" href={alt(koPath)} />
+    {!noindex && <link rel="alternate" hreflang="ko" href={alt(koPath)} />}
+    {!noindex && <link rel="alternate" hreflang="en" href={alt(enPath)} />}
+    {!noindex && <link rel="alternate" hreflang="x-default" href={alt(koPath)} />}
     <meta property="og:type" content={type} />
     <meta property="og:locale" content={lang === 'en' ? 'en_US' : 'ko_KR'} />
     <meta property="og:site_name" content={t.siteName} />

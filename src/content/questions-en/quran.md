@@ -17,7 +17,7 @@ Muslims believe the Qur'an is not a book written by a person but the word of God
 
 ## What's in it?
 
-The Qur'an has 114 chapters (*surahs*) and more than 6,000 verses, about the length of the New Testament. It isn't a story told from start to finish: themes come back again and again across the book.
+The Qur'an has 114 chapters (*surahs*) and more than 6,000 verses. It isn't a story told from start to finish: themes come back again and again across the book.
 
 - **God**: one, merciful, and near
 - **Stories of prophets and the righteous**: Adam, Noah, Abraham, Joseph, Moses and Jesus, and Mary, the mother of Jesus, whom the Qur’an deeply honours though she was not a prophet

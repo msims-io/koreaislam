@@ -46,5 +46,7 @@ export default defineConfig({
   site,
   base: base || undefined,
   trailingSlash: 'always',
+  // Smart quotes turn Korean opening quotes the wrong way round (’이슬람’), so quotes stay as typed.
+  markdown: { smartypants: false },
   integrations: [postBuild],
 });

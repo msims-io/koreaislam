@@ -33,6 +33,12 @@ const crumbs = [
   { name: cat, path: L(`/questions/#${q.data.category}`) },
   { name: q.data.title },
 ];
+// Search results cut long descriptions, so use the first whole sentences of the short answer that fit.
+const limit = en ? 170 : 100;
+const summary = (q.data.answer as string)
+  .split(/(?<=[.!?]["']?)\s+/)
+  .reduce((out, s) => (!out ? s : out.endsWith('\0') || out.length + s.length + 1 > limit ? out.replace(/\0?$/, '\0') : `${out} ${s}`), '')
+  .replace('\0', '');
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'FAQPage',
@@ -47,10 +53,10 @@ const jsonLd = {
   ],
 };
 const X = en
-  ? { verses: 'From the Quran on this topic', more: 'More verses on this theme', whole: 'Read a whole chapter', section: `More in “${cat}”`, quran: 'Quran' }
+  ? { verses: 'From the Qur\'an on this topic', more: 'More verses on this theme', whole: 'Read a whole chapter', section: `More in “${cat}”`, quran: 'Qur\'an' }
   : { verses: '이 주제에 대한 꾸란 구절', more: '이 주제의 구절 더 보기', whole: '한 장 전체 읽기', section: `‘${cat}’의 다른 질문`, quran: '꾸란' };
 ---
-<Base title={q.data.title} shareTitle={q.data.shareTitle} description={q.data.answer} jsonLd={jsonLd} lang={lang} crumbs={crumbs} type="article" image={`/og/${lang}/questions/${q.id}.png`} source={source}>
+<Base title={q.data.title} shareTitle={q.data.shareTitle} description={summary} jsonLd={jsonLd} lang={lang} crumbs={crumbs} type="article" image={`/og/${lang}/questions/${q.id}.png`} source={source}>
   <article class="prose">
     <Crumbs items={crumbs} lang={lang} />
     <h1>{q.data.title}</h1>
