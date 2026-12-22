@@ -5,7 +5,7 @@ category: korea
 order: 1
 featured: true
 keywords: [한국 이슬람 역사, 한국 무슬림, 튀르키예 군 6.25, 서울중앙성원, 이태원 모스크]
-related: [what-is-islam, mosque-neighborhood, violence]
+related: [muslim-countries, what-is-islam, mosque-neighborhood, violence]
 sources:
   - 한국이슬람교중앙회 (koreaislam.org)
   - Korea Times, "Korea Muslim Federation celebrates 70 years" (2025)
@@ -21,7 +21,7 @@ sources:
 
 ## 6·25 전쟁과 튀르키예 군인들
 
-현대 한국 이슬람의 시작은 6·25 전쟁이에요. 유엔군으로 참전한 튀르키예 여단은 1만 5천 명 가까운 군인을 보냈고, 많은 희생을 치르며 한국을 지켰어요. 그들은 전쟁 중에도 고아원을 세워 전쟁고아들을 돌봤습니다.
+현대 한국 이슬람의 시작은 6·25 전쟁이에요. 유엔군으로 참전한 튀르키예 여단은 1만 5천 명 가까운 군인을 보냈고, 많은 희생을 치르며 한국을 지켰어요. 그들은 전쟁 중에도 고아원을 세워 전쟁고아들을 돌봤습니다. 지금도 두 나라가 서로를 '형제의 나라'라고 부르는 이유예요. [튀르키예와 한국 이야기 더 보기](/questions/muslim-countries/)
 
 ## 아일라 이야기
 

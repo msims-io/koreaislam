@@ -41,7 +41,10 @@ const jsonLd = {
   ...(modified ? { dateModified: modified } : {}),
   isPartOf: { '@type': 'WebSite', name: t.siteName, url: new URL(L('/'), Astro.site).href },
   about: q.data.keywords.slice(0, 5).map((k: string) => ({ '@type': 'Thing', name: k })),
-  mainEntity: [{ '@type': 'Question', name: q.data.title, acceptedAnswer: { '@type': 'Answer', text: q.data.answer } }],
+  mainEntity: [
+    { '@type': 'Question', name: q.data.title, acceptedAnswer: { '@type': 'Answer', text: q.data.answer } },
+    ...q.data.faq.map((f: { q: string; a: string }) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  ],
 };
 const X = en
   ? { verses: 'From the Quran on this topic', more: 'More verses on this theme', whole: 'Read a whole chapter', section: `More in “${cat}”`, quran: 'Quran' }
@@ -58,6 +61,14 @@ const X = en
     <Fragment set:html="<!--al-start-->" />
     <Content />
     <Fragment set:html="<!--al-end-->" />
+    {q.data.faq.length > 0 && (
+      <section class="faq">
+        <h2>{en ? 'Quick questions' : '자주 묻는 질문'}</h2>
+        {q.data.faq.map((f: { q: string; a: string }) => (
+          <div class="faq-item"><h3>{f.q}</h3><p>{f.a}</p></div>
+        ))}
+      </section>
+    )}
     {q.data.sources.length > 0 && (
       <div class="sources">
         <strong>{t.q.sources}</strong>
@@ -108,6 +119,10 @@ const X = en
   )}
 </Base>
 <style>
+  .faq { margin-top: 40px; }
+  .faq-item { background: var(--surface); border-radius: var(--radius-lg); padding: 16px 20px; margin: 12px 0; }
+  .faq-item h3 { margin: 0 0 6px; font-size: 1.05rem; }
+  .faq-item p { margin: 0; }
   .more-block { margin-top: 48px; }
   .more-block h2 { font-size: 1.15rem; }
   .verse-card { display: flex; flex-direction: column; gap: 8px; }

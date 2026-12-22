@@ -1,6 +1,6 @@
 ---
 title: "What is zakat? Why do Muslims give away part of their wealth?"
-answer: "Zakat is the duty of every Muslim with wealth above a set threshold to give 2.5% of it each year to people in need. It is one of the five pillars of Islam, alongside prayer and fasting. Its name means \"purification\": giving cleanses both one's wealth and one's heart."
+answer: "Zakat is the duty of every Muslim with wealth above a set threshold to give 2.5% of it each year to people in need and the other causes the Qur'an names. It is one of the five pillars of Islam, alongside prayer and fasting. Its name means \"purification\": giving cleanses both one's wealth and one's heart."
 category: life
 order: 6
 keywords: [zakat, islamic charity, five pillars of islam, muslim giving, sadaqah, zakat calculation]
@@ -25,7 +25,7 @@ Zakat is one of the five pillars of Islam, the basic duties of every Muslim, tog
 
 ## Who receives it?
 
-The Qur'an names who zakat is for (9:60): the poor, those with no means of living, people crushed by debt, travellers stranded in hardship, and others in need. Zakat is not income for a mosque or an imam. From start to finish, it belongs to people in need.
+The Qur'an names eight uses for zakat (9:60): the poor, those with no means of living, the people who collect and distribute it, people whose hearts are being drawn to Islam, freeing people from slavery or captivity, people crushed by debt, work in the way of God, and travellers stranded in hardship. Most of these are people in hardship, and zakat may not be spent on anything outside the eight.
 
 ## Is there other giving besides zakat?
 
