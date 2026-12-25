@@ -26,7 +26,7 @@ The words apply to every part of daily life, not only food, but in Korea they're
 - **Alcohol** and anything intoxicating
 - Blood, and meat not slaughtered properly in God's name
 
-Vegetables, fruit, grains and fish are mostly halal. So Korean Muslims happily eat Korean food like kimchi, bibimbap and seafood pancakes. They do always check the ingredients on ramen seasoning, snacks and jellies for pork-derived ingredients.
+Vegetables, fruit, grains and fish are mostly halal. So Korean Muslims happily eat Korean food like kimchi, vegetable bibimbap and grilled fish. The schools of law differ a little on crab, shellfish and squid, and some Muslims eat only fish. They do always check the ingredients on ramen seasoning, snacks and jellies for pork-derived ingredients.
 
 ## Why eat this way?
 

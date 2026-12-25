@@ -8,6 +8,7 @@ related: [islam-in-korea, prayer, sharia]
 sources:
   - NPR, "In South Korea, a mosque under construction sparks tensions" (2023)
   - National Human Rights Commission of Korea statement (2023)
+  - "Maeil Shinmun, report on the council cutting 90% of the relocation budget (10 December 2026)"
 ---
 
 In recent years, conflicts over mosque construction in places like Daegu have made the news, and more people worry about what would happen if a mosque opened near them. Worrying about changes near your home is natural for anyone.
@@ -29,8 +30,8 @@ Many mosques are aware of this and try to keep in touch with neighbours: parking
 
 ## Aren't mosques dangerous?
 
-In Korea there has been a mosque in Itaewon since 1976, and since then mosques have opened in Busan, Jeonju, Ansan and many other cities. A mosque is a place for prayer, and anyone can quietly observe worship. Visiting one in person will likely ease much of the worry.
+In Korea there has been a mosque in Itaewon since 1976, and since then mosques have opened in Busan, Jeonju, Ansan and many other cities. A mosque is a place for prayer, and at many of them non-Muslims can quietly observe worship if they get in touch first. Visiting one in person will likely ease much of the worry.
 
 ## Conversation comes first
 
-In Daegu, the district office proposed moving the mosque to another site in July 2026, and as of December that is still being debated. Earlier in the conflict, pig heads were left in front of the mosque site, and the National Human Rights Commission expressed concern, judging some banners and actions to be hate speech. Muslims want to listen to their neighbours' worries while finding a way to live together through respectful conversation.
+In Daegu, the district office proposed moving the mosque to another site in July 2026. In December a district council committee cut 90% of the money for the new site, saying residents should be heard first, and nothing has been decided yet. Earlier in the conflict, pig heads were left in front of the mosque site, and the National Human Rights Commission expressed concern, judging some banners and actions to be hate speech. Muslims want to listen to their neighbours' worries while finding a way to live together through respectful conversation.

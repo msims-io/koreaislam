@@ -9,6 +9,7 @@ keywords: [muslim terrorism, islam terrorism, islam violence, are muslims danger
 related: [sharia, allahu-akbar, what-is-islam]
 sources:
   - "Qur'an 5:32, 2:190, 4:75, 60:8"
+  - "Sahih al-Bukhari 3015, Muwatta Malik 21:10 (protecting women and children in war)"
   - Amman Message (2004) and Letter to Baghdadi (2014), joint statements by Muslim scholars worldwide
   - Global Terrorism Index 2026, Institute for Economics & Peace
 ---
@@ -23,7 +24,7 @@ So does Islam really teach violence?
 
 The verse recounts a teaching given to the Children of Israel, and it makes an exception for punishing murder or "corruption in the land". Islamic scholars explain that such punishment is a matter for a lawful court, never for individuals.
 
-In Islam, harming innocent people, especially women, children, the elderly and people of religion, is a grave sin, even in wartime. The Qur'an teaches that those who do not attack you should be treated "with kindness and justice" (60:8).
+In Islam, harming innocent people, especially women, children, the elderly and people of religion, is a grave sin, even in wartime. The Prophet Muhammad (pbuh) forbade the killing of women and children in war (Sahih al-Bukhari 3015), and the first caliph, Abu Bakr, sent out his army with orders not to kill women, children or the elderly (Muwatta Malik 21:10). The Qur'an teaches that those who do not attack you should be treated "with kindness and justice" (60:8).
 
 ## Then what is "jihad"?
 
