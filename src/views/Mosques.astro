@@ -12,8 +12,8 @@ const T = en
   ? {
       title: 'Find a mosque near you',
       desc: 'Mosques across Korea: addresses, phone numbers and visitor information.',
-      intro: 'A mosque is where Muslims pray. Most welcome non-Muslims who want to look around quietly. If it is your first visit, phone ahead to ask about a good time.',
-      notice: 'This information was collected from public listings and has not yet been confirmed with each mosque. Please phone before you visit. If you spot something wrong,',
+      intro: 'A mosque is where Muslims pray. Many welcome non-Muslims who want to look around quietly. If it is your first visit, phone ahead to ask about a good time.',
+      notice: 'Addresses and phone numbers follow the Korea Muslim Federation website, checked in December 2026, unless a card says otherwise. We have not confirmed them with each mosque, so please phone before you visit. If you spot something wrong,',
       noticeLink: 'let us know',
       near: 'Sort by distance from me',
       all: 'All',
@@ -43,8 +43,8 @@ const T = en
   : {
       title: '가까운 성원 찾기',
       desc: '전국 이슬람 성원(모스크) 목록. 주소, 전화번호, 비무슬림 방문 안내.',
-      intro: '성원(모스크)은 무슬림이 기도하는 곳이에요. 대부분 무슬림이 아닌 분도 조용히 둘러볼 수 있어요. 처음 방문하신다면 미리 전화로 시간을 여쭤보시는 것이 좋아요.',
-      notice: '지금 보이는 정보는 공개된 자료를 모은 것이고, 아직 각 성원에 직접 확인하지는 못했어요. 방문 전에 꼭 전화로 확인해 주세요. 잘못된 정보를 발견하시면',
+      intro: '성원(모스크)은 무슬림이 기도하는 곳이에요. 무슬림이 아닌 분도 조용히 둘러볼 수 있는 곳이 많아요. 처음 방문하신다면 미리 전화로 시간을 여쭤보시는 것이 좋아요.',
+      notice: '따로 표시한 곳을 빼면, 주소와 전화번호는 2026년 12월 한국이슬람교중앙회 홈페이지 안내를 따랐어요. 각 성원에 직접 확인한 것은 아니니 방문 전에 꼭 전화해 주세요. 잘못된 정보를 발견하시면',
       noticeLink: '알려 주세요',
       near: '내 위치에서 가까운 순',
       all: '전체',
@@ -71,8 +71,8 @@ const T = en
       geoFail: '위치를 가져오지 못했어요. 지역을 선택해 주세요.',
       approx: '약',
     };
-// Map search text: the street address without floor or bracketed notes, which the map apps don't recognise.
-const mapQuery = (address: string) => encodeURIComponent(address.replace(/\s*\(.*?\)|,\s*\d+층|\s*일대/g, '').trim());
+// Map search text: the street address without what follows a comma (floor, building, room) or bracketed notes, which the map apps don't recognise.
+const mapQuery = (address: string) => encodeURIComponent(address.replace(/\s*\(.*?\)|,.*$/g, '').trim());
 const ask = SITE.kakaoUrl || localePath(lang, '/ask/');
 ---
 <Base title={T.title} description={T.desc} nextStep={false} lang={lang} crumbs={[{ name: T.title }]} image={`/og/${lang}/mosques.png`}>
@@ -107,7 +107,7 @@ const ask = SITE.kakaoUrl || localePath(lang, '/ask/');
               {m.visitors === 'welcome' ? <span class="tag tag-ok">{T.welcome}</span> : <span class="tag tag-warn">{T.unknown}</span>}
               {m.koreanSpeaker === true && <span class="tag tag-ok">{T.korean}</span>}
               {m.koreanSpeaker === undefined && <span class="tag">{T.koreanUnknown}</span>}
-              {!m.verified && <span class="tag">{T.unverified}</span>}
+              {!m.verified && m.source !== 'kmf' && <span class="tag">{T.unverified}</span>}
             </div>
             {note && <p class="small muted note">{note}</p>}
             <div class="links small">
