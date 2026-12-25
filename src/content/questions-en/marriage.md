@@ -1,6 +1,6 @@
 ---
 title: "Do I have to convert to marry a Muslim?"
-answer: "It depends. The Qur'an allows a Muslim man to marry a Christian or Jewish woman, and she doesn't need to convert. For a man marrying a Muslim woman, or a woman who has no religion or is Buddhist, Islamic scholars teach that an Islamic marriage requires becoming Muslim first. But conversion should be sincere belief, not a step in the paperwork."
+answer: "It depends. The Qur'an allows a Muslim man to marry a Christian or Jewish woman, and she doesn't need to convert. Islamic scholars teach that a man marrying a Muslim woman needs to become Muslim first for an Islamic marriage, and so does a woman who has no religion or is Buddhist. But conversion should be sincere belief, not a step in the paperwork."
 category: women
 order: 4
 keywords: [marry a muslim, muslim boyfriend, international marriage islam, convert to marry, muslim marriage rules, nikah]
