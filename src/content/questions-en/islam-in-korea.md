@@ -8,6 +8,8 @@ keywords: [history of islam in korea, korean muslims, turkish soldiers korean wa
 related: [muslim-countries, what-is-islam, mosque-neighborhood, violence]
 sources:
   - Korea Muslim Federation (koreaislam.org)
+  - "Encyclopedia of Korean Culture, \"Islam\" (이슬람교)"
+  - "Edaily, report on the number of Muslims in Korea (8 December 2026)"
   - Korea Times, "Korea Muslim Federation celebrates 70 years" (2025)
   - Goryeo song "Ssanghwajeom"
   - Film "Ayla - The Daughter of War" (2017) and Korea Times, "Two films revisit nation's painful history" (2018)
@@ -17,7 +19,7 @@ Many people think of Islam as an unfamiliar religion that arrived recently, but 
 
 ## Muslim merchants in Silla and Goryeo
 
-9th-century Arab geographers recorded a country called "Silla" at the far eastern edge of the world. In the Goryeo period, Muslim merchants known as *Hoehoe-in* (回回人) lived in the capital, Gaegyeong, and a widely known interpretation holds that the "Hoehoe-abi" in the Goryeo song *Ssanghwajeom* refers to them.
+9th-century Arab geographers recorded a country called "Silla" at the far eastern edge of the world. Goryeo records tell of Arab merchants arriving in 1024, 1025 and 1040, trading around Byeongnando, the port near the capital, Gaegyeong. Later, Muslim merchants known as *Hoehoe-in* (回回人) lived in the capital itself, and a widely known interpretation holds that the "Hoehoe-abi" in the Goryeo song *Ssanghwajeom* refers to them. Under King Sejong of Joseon, scholars compiled the astronomical manual *Chiljeongsan Oepyeon*, based on the Islamic calendar.
 
 ## The Korean War and the Turkish soldiers
 
@@ -37,8 +39,8 @@ Imams (religious leaders) in the Turkish units introduced Islam to Koreans, whic
 
 ## Seoul Central Mosque
 
-In 1976, Seoul Central Mosque opened on a hill in Itaewon, Yongsan-gu, Seoul. Korea's first mosque, it is still the centre of the Korean Muslim community. Mosques followed in Busan, Jeonju, Gwangju (Gyeonggi) and other cities, and today there are mosques and prayer rooms across the country.
+In 1976, Seoul Central Mosque opened on a hill in Itaewon, Yongsan-gu, Seoul, and it is still the centre of the Korean Muslim community. Mosques followed in Busan, Gwangju (Gyeonggi), Jeonju and other cities. Today the Korea Muslim Federation lists 21 mosques outside Seoul. [Find a mosque near you](/en/mosques/)
 
 ## Muslims in Korea today
 
-The number of Muslims in Korea is estimated at 150,000 to 250,000. Most are people who came from Indonesia, Uzbekistan, Pakistan, Bangladesh and elsewhere to work or study, and there are reported to be tens of thousands of Korean Muslims. Seoul Central Mosque says a good number of young Koreans visit every month wanting to learn about Islam.
+The Korea Muslim Federation estimates that about 360,000 Muslims live in Korea (reported in December 2026): about 320,000 from abroad and about 35,000 Koreans. This is an estimate, not an official government count, and other estimates differ. Most of those from abroad came from Indonesia, Uzbekistan, Pakistan, Bangladesh and elsewhere to work or study. Seoul Central Mosque says a good number of young Koreans visit every month wanting to learn about Islam.

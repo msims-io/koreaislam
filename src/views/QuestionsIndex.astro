@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import { render } from 'astro:content';
 import Crumbs from '../components/Crumbs.astro';
 import { UI, localePath, type Lang } from '../i18n';
 
@@ -27,7 +26,6 @@ const jsonLd = {
     })),
   },
 };
-const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await render(q)).Content })));
 ---
 <Base title={t.q.indexTitle} description={t.q.indexDesc} lang={lang} crumbs={crumbs} jsonLd={jsonLd} image={`/og/${lang}/questions.png`}>
   <div class="container qa">
@@ -56,35 +54,8 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
           </section>
         ))}
       </nav>
-      <div class="reader-pane" id="pane" data-nosnippet>
-        {bodies.map(({ q, Content }) => (
-          <article class="prose" id={`a-${q.id}`} data-answer={q.id} hidden>
-            <p class="eyebrow">{t.categories[q.data.category as keyof typeof t.categories]}</p>
-            <h2 class="pane-title">{q.data.title}</h2>
-            <div class="answer-box">
-              <strong>{t.q.short}</strong>
-              <p>{q.data.answer}</p>
-            </div>
-            <Content />
-            {q.data.faq.length > 0 && (
-              <>
-                <h2>{lang === 'en' ? 'Quick questions' : '자주 묻는 질문'}</h2>
-                {q.data.faq.map((f: { q: string; a: string }) => <><h3>{f.q}</h3><p>{f.a}</p></>)}
-              </>
-            )}
-            {q.data.sources.length > 0 && (
-              <div class="sources">
-                <strong>{t.q.sources}</strong>
-                <ul>{q.data.sources.map((s: string) => <li>{s}</li>)}</ul>
-                <p class="small">
-                  {q.data.reviewed ? t.q.reviewed : t.q.draft}{' '}
-                  <a href={localePath(lang, '/ask/')}>{t.q.feedback}</a>
-                </p>
-              </div>
-            )}
-          </article>
-        ))}
-      </div>
+      {/* Wide screens: the script below loads the chosen answer here from its own page, so each answer has one address for search engines. */}
+      <div class="reader-pane" id="pane"></div>
     </div>
   </div>
 </Base>
@@ -117,8 +88,8 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
     .qlist li { border-bottom: 0; }
     .qlist a[aria-current='true'] { background: var(--accent-soft); color: var(--accent-strong); font-weight: 600; }
     .reader-pane { display: block; grid-column: 2; grid-row: 1 / 3; overflow-y: auto; padding: 36px 12px 64px 0; scrollbar-width: thin; }
-    .reader-pane .prose { margin: 0; padding: 0; max-width: 800px; }
-    .pane-title { font-size: 2rem; line-height: 1.25; margin: 0 0 20px; }
+    .reader-pane :global(.pane-title) { font-size: 2rem; line-height: 1.25; margin: 0 0 20px; }
+    .reader-pane :global(.prose) { margin: 0; padding: 0; max-width: 800px; }
   }
 </style>
 <script>
@@ -147,22 +118,51 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
     const left = [...document.querySelectorAll<HTMLElement>('.qlist li:not([hidden]) a')];
     if (!left.length || left.some((a) => a.getAttribute('aria-current') === 'true')) return;
     const best = left.find((a) => terms.every((t) => a.textContent!.toLowerCase().includes(t))) ?? left[0];
-    if (show(best.dataset.q!, false)) pane.scrollTop = 0;
+    show(best.dataset.q!, false);
   };
   const wide = window.matchMedia('(min-width: 960px)');
   const pane = document.getElementById('pane')!;
+  const links = [...document.querySelectorAll<HTMLAnchorElement>('.qlist a')];
+  const answers = new Map<string, Promise<HTMLElement>>();
+  // The answer as it stands on its own page, without the breadcrumbs, and with the page title one level down.
+  const load = (link: HTMLAnchorElement) => {
+    const id = link.dataset.q!;
+    if (!answers.has(id)) {
+      const answer = fetch(link.href).then(async (r) => {
+        const article = r.ok && new DOMParser().parseFromString(await r.text(), 'text/html').querySelector<HTMLElement>('article.prose');
+        const h1 = article && article.querySelector('h1');
+        if (!article || !h1) throw new Error(link.href);
+        article.querySelector('nav')?.remove();
+        const h2 = document.createElement('h2');
+        h2.className = 'pane-title';
+        h2.textContent = h1.textContent;
+        h1.replaceWith(h2);
+        return article;
+      });
+      answer.catch(() => answers.delete(id));
+      answers.set(id, answer);
+    }
+    return answers.get(id)!;
+  };
+  let wanted = '';
   const show = (id: string, scroll: boolean) => {
-    const target = pane.querySelector<HTMLElement>(`[data-answer="${CSS.escape(id)}"]`);
-    if (!target) return false;
-    pane.querySelectorAll<HTMLElement>('[data-answer]').forEach((a) => (a.hidden = a !== target));
-    document.querySelectorAll<HTMLElement>('.qlist a').forEach((a) => {
+    const link = links.find((a) => a.dataset.q === id);
+    if (!link) return false;
+    wanted = id;
+    load(link).then(
+      (article) => {
+        if (wanted !== id) return;
+        pane.replaceChildren(article);
+        pane.scrollTop = 0;
+      },
+      // A chosen answer that will not load opens as a normal page instead.
+      () => { if (scroll && wanted === id) location.href = link.href; },
+    );
+    links.forEach((a) => {
       if (a.dataset.q === id) { a.setAttribute('aria-current', 'true'); a.scrollIntoView({ block: 'nearest' }); }
       else a.removeAttribute('aria-current');
     });
-    if (scroll) {
-      history.replaceState(null, '', `#${id}`);
-      pane.scrollTop = 0;
-    }
+    if (scroll) history.replaceState(null, '', `#${id}`);
     return true;
   };
   document.querySelector('.reader')!.addEventListener('click', (e) => {
@@ -172,9 +172,10 @@ const bodies = await Promise.all(all.map(async (q) => ({ q, Content: (await rend
     const m = new URL(a.href, location.href).pathname.match(/\/questions\/([^/]+)\/$/);
     if (m && show(m[1], true)) e.preventDefault();
   });
-  const first = document.querySelector<HTMLElement>('.qlist a')?.dataset.q;
-  const linked = show(decodeURIComponent(location.hash.slice(1)), false);
-  if (!linked && first) show(first, false);
+  // On narrow screens the list stands alone and each question opens its own page, so nothing is loaded.
+  const linked = wide.matches && show(decodeURIComponent(location.hash.slice(1)), false);
+  if (wide.matches && !linked && links[0]) show(links[0].dataset.q!, false);
+  wide.addEventListener('change', () => { if (wide.matches && !wanted && links[0]) show(links[0].dataset.q!, false); });
   const initial = new URLSearchParams(location.search).get('q');
   if (initial) input.value = initial;
   input.addEventListener('input', () => showMatch(run()));

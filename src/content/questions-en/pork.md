@@ -18,7 +18,7 @@ The Qur'an says in several places not to eat pork.
 
 > "He has forbidden you only carrion, blood, the flesh of swine, and what has been slaughtered in the name of anyone other than God. But whoever is forced by necessity, without wanting it and without going too far, commits no sin." (Qur'an 2:173)
 
-For Muslims this is above all about **following God's word**. Some people explain it in terms of pigs being unclean or pork being unhealthy, but Muslims don't keep the rule because they've worked out every reason: God set it, so they trust and follow it. It may help to think of it like Buddhist precepts or the Catholic practice of not eating meat on Fridays: a way of keeping faith with the body.
+For Muslims this is above all about **following God's word**. The Qur'an calls pork "impure" (6:145). Some people add that it is unhealthy, but Muslims don't keep the rule because they've worked out every reason: God set it, so they trust and follow it. It may help to think of it like Buddhist precepts or the Catholic practice of not eating meat on Fridays: a way of keeping faith with the body.
 
 ## The Bible has the same rule
 
@@ -38,6 +38,7 @@ How strictly people keep this varies a little from person to person. For the det
 
 It doesn't need to be complicated.
 
-- Fish, seafood, vegetables and egg dishes are mostly fine. There's plenty of Korean food to choose from, like vegetable bibimbap or seafood pajeon. Many Muslims eat beef or chicken only if it's halal.
+- Fish, vegetables, tofu and egg dishes are mostly fine. There's plenty of Korean food to choose from, like vegetable bibimbap, grilled fish or tofu dishes. Many Muslims eat beef or chicken only if it's halal.
+- Many Muslims eat crab, shellfish and squid. But the Hanafi school, followed by many people from Türkiye, Central Asia, Pakistan and Bangladesh, holds that only fish is allowed from the sea, so some avoid them.
 - Just ask what they can eat. Most people appreciate being asked.
 - If your friend turns down pork, they're keeping their faith, not rejecting you. Most don't mind others at the same table eating pork.

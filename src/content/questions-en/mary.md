@@ -21,6 +21,6 @@ Chapter 19, "Maryam", describes beautifully and tenderly how Mary gave birth to 
 
 ## A model for Muslim women
 
-For Muslims, Mary is a model of deep faith, purity and patience. Muslim families very often name their daughters Mariam.
+Muslims do not count Mary among the prophets, but they deeply honour her as a model of faith, purity and patience. Muslim families very often name their daughters Mariam.
 
 The way Catholics venerate Mary and the way Muslims honour her are alike in spirit. The difference is that Muslims do not pray to Mary; they pray only to God.

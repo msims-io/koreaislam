@@ -7,6 +7,7 @@ keywords: [muhammad, mahomet, founder of islam, prophet muhammad, life of muhamm
 related: [allah, quran, what-is-islam]
 sources:
   - "Qur'an 3:144, 18:110, 21:107, 33:40, 68:4"
+  - Sahih al-Bukhari 3535 (the parable of the last brick)
   - "Ibn Ishaq, The Life of the Prophet (Sira)"
 ---
 
@@ -30,7 +31,7 @@ Muslims worship God alone and do not pray to the Prophet. They also avoid drawin
 
 ## What does he mean to Muslims?
 
-For Muslims he is the man who delivered God's word and the **example** of living by it. The Qur'an calls him "a mercy to all the worlds" (21:107) and a man "of great moral character" (68:4), and says he is "the seal of the prophets" (33:40).
+For Muslims he is the man who delivered God's word and the **example** of living by it. The Qur'an calls him "a mercy to all the worlds" (21:107) and a man "of great moral character" (68:4), and says he is "the seal of the prophets" (33:40). So Muslims believe that no prophet comes after Muhammad (pbuh). He compared the prophets before him and himself to a beautiful house with one brick missing, and said that he was that last brick (Sahih al-Bukhari 3535).
 
 So Muslims treasure the reports of his words and actions (*hadith*) and try to follow him, from how to pray to how to treat a neighbour. When they say or write his name, they add a blessing, "peace be upon him" (pbuh), as a mark of respect. That's why this site adds it after his name.
 
