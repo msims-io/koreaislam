@@ -23,9 +23,11 @@ On this site we write "하나님" (God), which reads naturally to Korean readers
 
 One short chapter of the Qur'an sums up how Muslims understand God:
 
-> "Say: He is God, the One. God, the Eternal. He neither begets nor is begotten, and there is none comparable to Him." (Qur'an 112)
+> "Say: He is God, the One. God, who needs nothing, and on whom all depend. He neither begets nor is begotten, and there is none comparable to Him." (Qur'an 112)
 
 Almost every chapter of the Qur'an begins with "In the name of God, the Most Merciful, the Most Compassionate." For Muslims, God is above all **a God of mercy**.
+
+In some verses of the Qur'an God speaks of Himself as "We". This does not mean more than one: like a king's "we", it expresses majesty. God is only one.
 
 ## Is He the same God as in Christianity?
 

@@ -7,6 +7,7 @@ keywords: [islam polygamy, muslim four wives, polygamy, islamic marriage]
 related: [marriage, women-rights, sharia]
 sources:
   - "Qur'an 4:3, 4:129"
+  - Sahih al-Bukhari 4574 (Aisha's explanation)
   - Pew Research Center, Polygamy is rare around the world (2020)
 ---
 
@@ -16,11 +17,11 @@ sources:
 
 > "...marry women of your choice, two, three or four. But if you fear you will not be able to treat them justly, then only one..." (Qur'an 4:3)
 
-This verse came at a time when war had killed many men and left many orphans and widows. It was a permission meant to care for unprotected women and children, not a command to satisfy men's desires. Elsewhere the Qur'an adds:
+Aisha, the wife of the Prophet Muhammad (pbuh), explained that this verse was about guardians of orphan girls. Some were drawn by the girls' wealth and beauty and wanted to marry them without giving a fair marriage gift. The verse told them that if they could not be just to the orphans, they should marry other women instead (Sahih al-Bukhari 4574). It was also a time when war had left many orphans and widows. It is a permission with conditions that protect the vulnerable, not a command to satisfy men's desires. Elsewhere the Qur'an adds:
 
-> "You will never be able to treat your wives with equal justice, however much you may wish to..." (Qur'an 4:129)
+> "You will never be able to treat your wives equally, however much you may wish to. So do not turn altogether towards one and leave another as if suspended..." (Qur'an 4:129)
 
-So many Islamic scholars explain that one wife is the norm, and more than one a very exceptional case.
+Scholars have traditionally explained it this way: no one can share out the love in their heart equally, but a husband must share his spending and his time fairly. If he cannot, it must be one wife. Many scholars, including leading scholars of the Shafi'i and Hanbali schools, recommend having only one.
 
 ## What is the reality?
 

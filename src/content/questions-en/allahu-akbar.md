@@ -6,7 +6,7 @@ order: 3
 keywords: [allahu akbar, allahu akbar meaning, takbir]
 related: [allah, prayer, violence]
 sources:
-  - Sahih al-Bukhari, Sahih Muslim (prayer and takbir)
+  - Sahih al-Bukhari 789 (saying the takbir in prayer)
 ---
 
 Hearing this phrase in films or the news can feel chilling, because it so often comes with scenes of violence. For Muslims, though, it means something completely different.
@@ -17,8 +17,8 @@ Hearing this phrase in films or the news can feel chilling, because it so often 
 
 ## When do Muslims say it?
 
-- **In prayer**: Muslim prayer begins with these words, and they are said at each change of position. With five prayers a day, that's dozens of times daily.
-- **When a baby is born**: the call to prayer (*adhan*) is whispered into a newborn's ear, and these are its first words.
+- **In prayer**: Muslim prayer begins with these words, and they are said at almost every change of position. With five prayers a day, that's dozens of times daily.
+- **When a baby is born**: many Muslim families whisper the call to prayer (*adhan*) into a newborn's ear, and these are its first words.
 - **In joy or surprise**: on hearing good news, seeing a beautiful view, or when a goal is scored in football.
 - **In fear or hardship**: it is also a comfort: "God is bigger than my worries."
 

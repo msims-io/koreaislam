@@ -10,8 +10,9 @@ import { autolinkHtml } from './src/lib/autolink.mjs';
 const site = (process.env.SITE_URL || 'https://example.kr').replace(/^http:\/\/(?!localhost)/, 'https://');
 const base = (process.env.BASE_PATH || '').replace(/\/$/, '');
 
-// After the build: (1) link the first mention of key words in question pages to the page that
-// explains them (src/lib/autolink.mjs), then (2) when the site lives under a sub-path, prefix every
+// After the build: (1) put back "~" where Markdown struck text out: Korean writes ranges as 85~90%, and two of them in
+// one paragraph read as strikethrough, which this site never uses. (2) Link the first mention of key words in question
+// pages to the page that explains them (src/lib/autolink.mjs). (3) When the site lives under a sub-path, prefix every
 // root-relative href/src/action in the built HTML with it (pages and Markdown link with root paths like "/questions/").
 const postBuild = {
   name: 'post-build',
@@ -24,7 +25,7 @@ const postBuild = {
           if (e.isDirectory()) await walk(p);
           else if (e.name.endsWith('.html')) {
             const s = await readFile(p, 'utf8');
-            let out = s;
+            let out = s.replace(/<del>([\s\S]*?)<\/del>/g, '~$1~');
             const rel = '/' + p.slice(root.length).replace(/\\/g, '/').replace(/^\//, '').replace(/index\.html$/, '');
             const q = rel.match(/^(\/en)?\/questions\/[^/]+\/$/);
             if (q) out = autolinkHtml(out, q[1] ? 'en' : 'ko', rel);

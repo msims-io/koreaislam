@@ -6,7 +6,7 @@ order: 3
 keywords: [muslim prayer, pray five times a day, salah, direction of prayer, mecca direction]
 related: [ramadan, allahu-akbar, what-is-islam]
 sources:
-  - "Qur'an 2:144, 2:238, 29:45"
+  - "Qur'an 2:144, 2:238, 5:6, 29:45, 62:9"
 ---
 
 You may have seen Muslims kneeling and bowing down on the street or in an airport prayer room. For Muslims, prayer is the rhythm that holds the day together.
@@ -23,7 +23,7 @@ Prayer times follow the position of the sun, so they shift a little with the sea
 
 ## How do Muslims pray?
 
-Before praying, they wash their hands, mouth, face, arms and feet with water (*wudu*). Then, facing the Kaaba in Mecca (2:144), they stand, bow from the waist and prostrate with the forehead on the ground, repeating these movements while reciting verses of the Qur'an. Putting the forehead on the ground (*sujud*) is the moment of greatest humility before God.
+Before praying, they wash their hands, mouth, nose, face and arms with water, wipe their head with wet hands, and wash their feet (*wudu*, 5:6). Then, facing the Kaaba in Mecca (2:144), they stand, bow from the waist and prostrate with the forehead on the ground, repeating these movements while reciting verses of the Qur'an. Putting the forehead on the ground (*sujud*) is the moment of greatest humility before God.
 
 If you think of Buddhist prostrations, especially the full-body prostration (오체투지), you'll notice the resemblance.
 
@@ -35,4 +35,4 @@ Stopping work five times a day to stand before God reminds you what matters more
 
 ## Friday congregational prayer
 
-At midday on Friday, Muslims gather at the mosque to hear a sermon and pray together (*Jumu'ah*). That's why mosques get busy around Friday lunchtime. At many mosques, non-Muslims can quietly observe if they get in touch in advance.
+At midday on Friday, Muslims gather at the mosque to hear a sermon and pray together (*Jumu'ah*). The Qur'an calls believers to "hurry to the remembrance of God" (62:9): it is a duty for adult men, and women may join too. That's why mosques get busy around Friday lunchtime, and why a Muslim colleague may ask for a slightly longer lunch break on Fridays. At many mosques, non-Muslims can quietly observe if they get in touch in advance.

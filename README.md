@@ -66,7 +66,7 @@ tags with a 1200x630 image, breadcrumbs (visible and as structured data), and `n
 
 - [ ] Native Korean editor pass on all copy (drafted by Claude)
 - [ ] Scholar review of every question page, then set `reviewed: true`
-- [ ] Phone-verify each mosque: address, phone, visitor policy, Korean speaker; set `verified: true`. Hangul addresses outside Seoul were transliterated from English directory entries and may be wrong.
+- [ ] Phone-verify each mosque: address, phone, visitor policy, Korean speaker; set `verified: true`. Addresses and phone numbers follow the Korea Muslim Federation's own list (checked 2026-12-25), except Daejeon, which is not on it (`source: 'other'`).
 - [ ] KakaoTalk Channel: removed from the site for now (2026-11-27). When a channel exists, set `kakaoUrl` in `src/config.ts` and all buttons return.
 - [x] Question form: Tally forms embedded on the Ask pages (ids in `src/config.ts`); submissions go to the owner of the Tally account. Someone must read and answer them (mostly Korean).
 - [ ] About page, "Who makes it?" section: removed for now (2026-11-27). Add it back once there are real people to introduce (writers, editor, reviewing scholar). Do not describe the site as made by Muslims living in Korea unless that becomes true.
@@ -75,6 +75,15 @@ tags with a 1200x630 image, breadcrumbs (visible and as structured data), and `n
 - [x] Name and domain chosen: 이슬람 이야기, islamiyagi.com
 - [x] Registered with Naver Search Advisor and Google Search Console
 - [ ] Confirm "Enforce HTTPS" is ticked in GitHub Pages settings
+
+## Editorial line
+
+The site explains Islam as Sunni Muslims understand it, and says so on the About page.
+
+- Rest every teaching on the Qur'an and authentic hadith, and give the number: `꾸란 4:3`, `사히흐 부카리 4574` (sunnah.com numbering).
+- Where the four Sunni schools (Hanafi, Maliki, Shafi'i, Hanbali) agree, say so plainly instead of "most scholars". Where they differ on a practical point (seafood, the bride's guardian), say that too.
+- When a verse is quoted in part, mark the cut with "…" or "part of", and never cut away a condition or an exception.
+- Leave out political and sectarian history.
 
 ## Honorific for the Prophet Muhammad
 

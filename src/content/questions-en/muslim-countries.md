@@ -5,7 +5,7 @@ shareTitle: "Türkiye, Korea's brother country, and Muslim countries today"
 category: women
 order: 3
 featured: true
-keywords: [turkiye korea brother country, turkey korea brother country, why turkey korea brothers, turkey korean war, muslim countries women, muslim woman president, country with most muslims, muslim countries, islamic countries women, turkiye women, malaysia women, indonesia women, muslim female prime minister, muslim woman president, hijab choice]
+keywords: [turkiye korea brother country, turkey korea brother country, why turkey korea brothers, turkey korean war, muslim countries women, muslim woman president, country with most muslims, muslim countries, islamic countries women, turkiye women, malaysia women, indonesia women, muslim female prime minister, hijab choice]
 related: [hijab, women-rights, islam-in-korea]
 faq:
   - q: "Why do Koreans call Türkiye (Turkey) a brother country?"
@@ -13,7 +13,7 @@ faq:
   - q: "Have Muslim-majority countries had women presidents or prime ministers?"
     a: "Yes. Women have led Pakistan (Benazir Bhutto, 1988), Bangladesh (Khaleda Zia, Sheikh Hasina), Türkiye (Tansu Çiller, 1993), Indonesia (Megawati, 2001), Kyrgyzstan, Kosovo and Tunisia."
   - q: "Do all women in Muslim countries have to wear the hijab?"
-    a: "No. In many Muslim-majority countries, including Türkiye, Indonesia, Malaysia and Central Asia, wearing the hijab is a personal choice: some women wear it and some don't. The Qur'an says, 'There is no compulsion in religion' (2:256)."
+    a: "No. Many Muslim-majority countries, including Türkiye, Indonesia and Malaysia, have no national law that forces women to wear it. Islamic scholars teach that the hijab is a duty before God, and in practice some women wear it and some don't."
   - q: "Which country has the most Muslims?"
     a: "Indonesia, with more than 230 million Muslims. It is also one of the countries with the most K-pop fans in the world."
 sources:
@@ -57,7 +57,7 @@ Women run central banks, ministries and space programmes. Zeti Akhtar Aziz led M
 
 ## Muslim countries led by women
 
-Many people are surprised to learn how many Muslim-majority countries have elected a woman as head of government or state.
+Many people are surprised to learn how many Muslim-majority countries have had a woman as head of government or state.
 
 - **Pakistan**: Benazir Bhutto became prime minister in 1988, the first woman elected to lead a Muslim-majority country.
 - **Bangladesh**: two women, Khaleda Zia and Sheikh Hasina, led the government for most of the years between 1991 and 2024.
@@ -73,7 +73,7 @@ In Singapore, where Muslims are a minority, Halimah Yacob, a Muslim woman who we
 
 Walk down a street in Jakarta, Kuala Lumpur or Istanbul and you'll see women in a hijab walking alongside women without one, sometimes friends or sisters. Many women describe wearing it as their own decision, made as adults, as an expression of faith.
 
-Türkiye is a good example of how the hijab became a political question in both directions. For decades, women who wore a headscarf were not allowed to study at university or work in the civil service. Those bans were lifted between 2010 and 2013. Many Muslims believe that neither forcing women to cover nor forbidding them to cover is right: it should be her choice. The Qur'an says, "There is no compulsion in religion" (2:256).
+Türkiye is a good example of how the hijab became a political question in both directions. For decades, women who wore a headscarf were not allowed to study at university or work in the civil service. Those bans were lifted between 2010 and 2013. Many Muslims see the hijab as a duty before God, and also believe that a state should neither force women to cover nor forbid them to. [Why do Muslim women wear the hijab?](/en/questions/hijab/)
 
 ## Other countries worth knowing
 
