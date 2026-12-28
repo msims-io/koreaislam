@@ -10,6 +10,7 @@ const source = (p: string, en: boolean): string | undefined => {
   if (q) return `src/content/${en ? 'questions-en' : 'questions'}/${q[1]}.md`;
   if (/^\/verses\/[^/]+\/$/.test(p)) return 'src/data/surahs.ts';
   if (p === '/verses/') return 'src/data/verses.ts';
+  if (p === '/prayer/') return 'src/data/salah.ts';
   if (p === '/mosques/') return 'src/data/mosques.ts';
   if (p === '/questions/') return `src/content/${en ? 'questions-en' : 'questions'}`;
   if (p === '/') return `src/views/Home.astro`;
@@ -20,7 +21,7 @@ const source = (p: string, en: boolean): string | undefined => {
 export const GET: APIRoute = async ({ site }) => {
   const qs = await getCollection('questions');
   const ko = ['/', '/questions/', '/you/', '/you/christian/', '/you/buddhist/', '/you/non-religious/', '/verses/',
-    ...SURAHS.map((s) => `/verses/${s.slug}/`), '/mosques/', '/ask/', '/about/',
+    ...SURAHS.map((s) => `/verses/${s.slug}/`), '/prayer/', '/mosques/', '/ask/', '/about/',
     ...qs.map((q) => `/questions/${q.id}/`)];
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const url = (p: string) => new URL(base + p, site).href;
