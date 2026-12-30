@@ -45,7 +45,8 @@ h3 { font-size: 1.12rem; margin: 1.6em 0 0.4em; }
 /* Header */
 .site-header { background: var(--bg); position: sticky; top: 0; z-index: 5; border-bottom: 1px solid var(--surface-2); }
 .site-header .container { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 64px; flex-wrap: wrap; }
-.brand { font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; letter-spacing: -0.03em; }
+.brand { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 1.15rem; color: var(--text); text-decoration: none; letter-spacing: -0.03em; }
+.brand img { width: 32px; height: 32px; border-radius: 9px; flex: none; }
 .brand span { color: var(--text); }
 .nav { display: flex; gap: 2px; flex-wrap: wrap; }
 .nav a { color: var(--text-2); text-decoration: none; padding: 8px 12px; border-radius: 10px; font-size: 0.97rem; font-weight: 500; }
