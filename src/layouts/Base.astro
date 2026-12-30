@@ -116,7 +116,7 @@ const nav = [
     <a class="skip" href="#main">{t.skip}</a>
     <header class="site-header">
       <div class="container">
-        <a class="brand" href={L('/')}>{t.brandA}<span>{t.brandB}</span></a>
+        <a class="brand" href={L('/')} aria-label={lang === 'ko' ? undefined : 'Islam Iyagi (이슬람 이야기)'}><img src="/favicon.svg" alt="" width="32" height="32" /><span lang="ko">이슬람 이야기</span></a>
         <a class="lang-switch" href={other.path} hreflang={other.lang} lang={other.lang} title={t.switchTitle}>{t.switchLabel}</a>
         <nav class="nav" aria-label={t.navLabel}>
           {nav.map((n) => (
